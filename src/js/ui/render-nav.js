@@ -1,10 +1,10 @@
 import { icons } from "./icons.js";
 
 const TABS = [
-  { id: "home", label: "Lộ Trình", icon: "bookOpen", matchViews: ["home", "level", "stage"] },
+  { id: "home", label: "Trang Chủ", icon: "bookOpen", matchViews: ["home", "level", "stage"] },
   { id: "endless", label: "Hỏi Ngu", icon: "sparkles", matchViews: ["endless"] },
   { id: "listen", label: "Nghe", icon: "headphones", matchViews: ["listen"] },
-  { id: "match", label: "Ghép 45s", icon: "zap", matchViews: ["match"] },
+  { id: "match", label: "Ghép Thẻ", icon: "zap", matchViews: ["match"] },
   { id: "notebook", label: "Từ Điển", icon: "library", matchViews: ["notebook"] }
 ];
 

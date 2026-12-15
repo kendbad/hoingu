@@ -318,6 +318,7 @@ appRoot.addEventListener("click", (e) => {
     state.soundOn = !state.soundOn;
     store.save();
     render();
+    showToast(state.soundOn ? "Đã bật âm thanh" : "Đã tắt âm thanh");
   } else if (action === "open-level") {
     openLevel(parseInt(btn.dataset.lv, 10));
   } else if (action === "level-page") {
@@ -337,7 +338,7 @@ appRoot.addEventListener("click", (e) => {
   } else if (action === "toggle-star") {
     const nowStarred = store.toggleStarred(parseInt(btn.dataset.id, 10));
     playTone("click", state.soundOn);
-    showToast(nowStarred ? "Đã đánh dấu thẻ từ" : "Đã bỏ đánh dấu thẻ");
+    showToast(nowStarred ? "Đã lưu thẻ từ" : "Đã bỏ lưu thẻ");
     if (state.view === "notebook") {
       const starredChip = document.querySelector("#nb-status-filters [data-filter='starred']");
       if (starredChip) starredChip.textContent = `Đánh dấu (${state.starredIds.length})`;
@@ -392,6 +393,17 @@ appRoot.addEventListener("click", (e) => {
     state.nbPage = parseInt(btn.dataset.page, 10) || 1;
     updateNotebookResultsDOM(store);
     window.scrollTo({ top: 0, behavior: "smooth" });
+  } else if (action === "nb-clear") {
+    playTone("click", state.soundOn);
+    state.nbQuery = "";
+    state.nbPage = 1;
+    const input = document.getElementById("nb-search-input");
+    if (input) {
+      input.value = "";
+      input.focus();
+    }
+    btn.hidden = true;
+    updateNotebookResultsDOM(store);
   }
 });
 
@@ -399,6 +411,8 @@ appRoot.addEventListener("input", (e) => {
   if (e.target && e.target.id === "nb-search-input") {
     state.nbQuery = e.target.value;
     state.nbPage = 1;
+    const clearBtn = document.getElementById("nb-clear-btn");
+    if (clearBtn) clearBtn.hidden = state.nbQuery.length === 0;
     updateNotebookResultsDOM(store);
   }
 });

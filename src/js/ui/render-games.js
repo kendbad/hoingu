@@ -2,17 +2,19 @@ import { icons } from "./icons.js";
 import { escapeHtml } from "./utils.js";
 
 function renderLevelFilterChips(filterLv, mode) {
-  let html = `<div class="filter-row" role="group" aria-label="Lọc cấp độ HSK">`;
-  html += `
-    <button
-      type="button"
-      class="chip ${filterLv === 0 ? "is-active" : ""}"
-      data-action="game-filter"
-      data-mode="${mode}"
-      data-lv="0"
-    >
-      Tất cả 5.000
-    </button>
+  let html = `
+    <div class="filter-group">
+      <span class="filter-label">Chọn cấp độ:</span>
+      <div class="filter-row" role="group" aria-label="Chọn cấp độ HSK">
+        <button
+          type="button"
+          class="chip ${filterLv === 0 ? "is-active" : ""}"
+          data-action="game-filter"
+          data-mode="${mode}"
+          data-lv="0"
+        >
+          Tất cả 5.000
+        </button>
   `;
   for (let lv = 1; lv <= 6; lv++) {
     html += `
@@ -27,7 +29,7 @@ function renderLevelFilterChips(filterLv, mode) {
       </button>
     `;
   }
-  html += `</div>`;
+  html += `</div></div>`;
   return html;
 }
 
@@ -70,29 +72,29 @@ export function renderMiniQuiz(store, isListen) {
 
       <div class="meaning-hero">
         ${isListen ? `
-          <h1 class="page-title" style="font-size:21px;margin-bottom:4px;">Nghe phát âm và chọn nghĩa đúng</h1>
-          <p class="page-sub" style="margin-bottom:14px;">Bấm nghe giọng Trung hoặc Anh để đoán câu tiếng Việt</p>
+          <h1 class="page-title" style="font-size:21px;margin-bottom:4px;">Bấm nút xanh để nghe, rồi chọn 1 đáp án đúng bên dưới</h1>
+          <p class="page-sub" style="margin-bottom:14px;">Có thể bấm nghe lại nhiều lần trước khi chọn</p>
           <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
-            <button type="button" id="listen-zh-btn" class="btn btn-sage" data-action="speak" data-lang="zh-CN" data-rate="0.95" data-text="${escapeHtml(t.zh)}">
-              ${icons.speaker()} <span>Nghe Trung</span>
+            <button type="button" id="listen-zh-btn" class="btn btn-sage btn-lg" data-action="speak" data-lang="zh-CN" data-rate="0.95" data-text="${escapeHtml(t.zh)}">
+              ${icons.speaker()} <span>Nghe Tiếng Trung</span>
             </button>
             <button type="button" id="listen-zh-slow-btn" class="btn" data-action="speak" data-lang="zh-CN" data-rate="0.65" data-text="${escapeHtml(t.zh)}">
-              ${icons.turtle()} <span>Trung 0.7×</span>
+              ${icons.turtle()} <span>Nghe chậm</span>
             </button>
             <button type="button" id="listen-en-btn" class="btn" data-action="speak" data-lang="en-US" data-rate="0.95" data-text="${escapeHtml(t.en)}">
-              ${icons.speaker()} <span>Nghe Anh</span>
+              ${icons.speaker()} <span>Nghe Tiếng Anh</span>
             </button>
           </div>
         ` : `
-          <div class="meaning-label">Câu song ngữ này có nghĩa là gì?</div>
-          <h1 class="quiz-prompt-bilingual" style="margin:4px 0 0;">${escapeHtml(t.en)} · ${escapeHtml(t.zh)}</h1>
+          <div class="meaning-label">Câu này tiếng Việt nghĩa là gì? Bấm chọn 1 đáp án bên dưới:</div>
+          <h1 class="quiz-prompt-bilingual" style="margin:6px 0 0;">${escapeHtml(t.en)} · ${escapeHtml(t.zh)}</h1>
           <div class="quiz-prompt-bo">${escapeHtml(t.enBo)} · ${escapeHtml(t.zhBo)}</div>
           <div style="margin-top:12px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-sm" data-action="speak" data-lang="en-US" data-rate="0.95" data-text="${escapeHtml(t.en)}">
-              ${icons.speaker()} <span>Anh</span>
+            <button type="button" class="btn" data-action="speak" data-lang="en-US" data-rate="0.95" data-text="${escapeHtml(t.en)}">
+              ${icons.speaker()} <span>Nghe Anh</span>
             </button>
-            <button type="button" class="btn btn-sm" data-action="speak" data-lang="zh-CN" data-rate="0.95" data-text="${escapeHtml(t.zh)}">
-              ${icons.speaker()} <span>Trung</span>
+            <button type="button" class="btn" data-action="speak" data-lang="zh-CN" data-rate="0.95" data-text="${escapeHtml(t.zh)}">
+              ${icons.speaker()} <span>Nghe Trung</span>
             </button>
           </div>
         `}
@@ -102,12 +104,12 @@ export function renderMiniQuiz(store, isListen) {
 
       ${answered ? `
         <div class="reveal-box ${isCorrect ? "is-good" : "is-bad"}">
-          <strong>${isCorrect ? "Quá đỉnh! (+20 xu)" : "Sai rồi thư sinh ơi!"}</strong><br>
+          <strong>${isCorrect ? "✓ ĐÚNG RỒI! (+20 xu)" : "✗ CHƯA ĐÚNG — Xem đáp án bên dưới nhé:"}</strong><br>
           <span><strong>${escapeHtml(t.vi)}</strong>: ${escapeHtml(t.en)} (${escapeHtml(t.enBo)}) — ${escapeHtml(t.zh)} (${escapeHtml(t.zhBo)})</span><br>
-          <span style="color:var(--ink-secondary);">Mẹo: ${escapeHtml(t.tip)}</span>
+          <span style="color:var(--ink-secondary);">Mẹo nhớ: ${escapeHtml(t.tip)}</span>
         </div>
         <div class="study-actions">
-          <button type="button" id="next-quiz-btn" class="btn btn-primary btn-grow" data-action="next-mini-quiz" data-mode="${mode}">
+          <button type="button" id="next-quiz-btn" class="btn btn-primary btn-lg btn-grow" data-action="next-mini-quiz" data-mode="${mode}">
             <span>Câu tiếp theo</span>
             ${icons.arrowRight()}
           </button>
@@ -126,12 +128,12 @@ export function renderMatch(store) {
       <section class="card" style="text-align:center;padding:28px 20px;">
         <span class="tag-pill">Hết giờ thử thách</span>
         <h1 class="page-title" style="margin-top:12px;">Vượt qua ${clearedRounds} vòng ghép thẻ</h1>
-        <p class="page-sub tnum" style="margin-bottom:18px;">
+        <p class="page-sub tnum" style="margin-bottom:20px;">
           Tổng điểm: <strong>${state.score} xu</strong> · Kỷ lục cá nhân: <strong>${state.bestMatchRounds} vòng</strong>
         </p>
-        <button type="button" id="restart-match-btn" class="btn btn-primary" data-action="restart-match">
+        <button type="button" id="restart-match-btn" class="btn btn-primary btn-lg" data-action="restart-match">
           ${icons.zap()}
-          <span>Chơi lại ván mới 45s</span>
+          <span>Chơi lại ván mới 45 giây</span>
         </button>
       </section>
     `;
@@ -158,7 +160,8 @@ export function renderMatch(store) {
         data-idx="${idx}"
         ${isDone ? "disabled" : ""}
       >
-        <span>${escapeHtml(it.text)}</span>
+        <span class="match-kind ${it.type === "vi" ? "is-vi" : "is-bi"}">${it.type === "vi" ? "Tiếng Việt" : "Anh · Trung"}</span>
+        <span class="match-text">${escapeHtml(it.text)}</span>
         ${it.sub ? `<span class="match-sub">${escapeHtml(it.sub)}</span>` : ""}
       </button>
     `;
@@ -168,8 +171,8 @@ export function renderMatch(store) {
     <section class="card">
       <div class="match-bar">
         <div>
-          <h1 class="page-title" style="font-size:21px;margin:0;">Ghép Thẻ Siêu Tốc</h1>
-          <p class="page-sub tnum" style="margin:2px 0 0;">Vòng ${state.matchRound} · Xong vòng cộng thêm +8s</p>
+          <h1 class="page-title" style="font-size:21px;margin:0;">Ghép Thẻ 45 Giây</h1>
+          <p class="page-sub tnum" style="margin:2px 0 0;">Vòng ${state.matchRound} · Xong vòng cộng thêm +8 giây</p>
         </div>
         <div id="match-timer" class="match-timer-pill tnum ${urgent ? "is-urgent" : ""}">
           ${icons.clock()}
@@ -178,6 +181,10 @@ export function renderMatch(store) {
       </div>
 
       ${renderLevelFilterChips(state.filterLv, "match")}
+
+      <div class="game-rule-banner">
+        Cách chơi: Chạm 1 ô <strong>TIẾNG VIỆT</strong> rồi chạm 1 ô <strong>ANH · TRUNG</strong> có cùng nghĩa!
+      </div>
 
       <div class="progress-track slim" style="margin-bottom:2px;">
         <div id="match-timer-bar" class="progress-fill" style="width:${pctTime}%"></div>
