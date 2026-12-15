@@ -1,18 +1,60 @@
-# Hỏi Ngu Song Ngữ: Anh - Trung 5.000 Từ (Phiên Bản Cổ Trang Đan Mây)
+# Hỏi Ngu Song Ngữ: Anh – Trung 5.000 Từ
 
-Ứng dụng học song ngữ **Tiếng Anh & Tiếng Trung** cùng lúc dành cho người mới bắt đầu, trí nhớ kém hoặc dễ mất tập trung, thiết kế theo phong cách **Cổ Trang Nâu Be — Nền Đan Mây — Khung Viền Gỗ Trắc**.
+Ứng dụng web học song ngữ **Tiếng Anh & Tiếng Trung** cùng lúc qua **âm bồi tiếng Việt trực quan**, **mẹo nhớ nhanh não cá vàng** và **3 chế độ mini-game phản xạ** — thiết kế tối giản theo phong cách **Tối Giản Thư Các** (giấy xuyến ấm, dấu ấn chu sa, không phụ thuộc framework runtime).
+
+- **Live Demo:** https://hoingu.pages.dev
+- **Repository:** https://github.com/kendbad/hoingu
 
 ## Điểm Nổi Bật
-- **Kho 5.000 thẻ từ/cụm từ độc nhất (`#1 - #5000`)**: Chia thành **1.250 ải học** (4 thẻ/ải) từ **HSK 1 / A1** đến **HSK 6 / C2**.
-- **Âm bồi tiếng Việt trực quan**: Giúp đọc được ngay lập tức cả tiếng Anh và tiếng Trung mà không cần biết trước bảng chữ cái hay phiên âm quốc tế.
-- **Mẹo Nhớ Nhanh • Não Cá Vàng**: Mỗi thẻ đi kèm câu liên tưởng hình ảnh/âm thanh hài hước giúp nhớ sâu chỉ sau vài giây.
-- **Phát âm chuẩn 1 chạm + Đọc chậm 0.7x**: Tích hợp Web Speech API đọc giọng Anh - Mỹ (`en-US`) và Trung Quốc (`zh-CN`) hoàn toàn ngoại tuyến.
-- **3 Chế Độ Trò Chơi Chống Buồn Ngủ**:
-  1. **🎲 Hỏi Ngu Vô Tận**: Đố vui trắc nghiệm lầy lội có lọc theo từng cấp độ HSK 1–6.
-  2. **🎧 Luyện Tai Nghe Phản Xạ**: Nghe giọng đọc chuẩn/chậm và đoán nghĩa tiếng Việt.
-  3. **⚡ Ghép Thẻ Siêu Tốc 45s**: Đua tốc độ ghép cặp nghĩa Việt với thẻ song ngữ (xong mỗi vòng cộng thêm `+8 giây`).
-- **📚 Tàng Kinh Các Chống Lú**: Tra cứu tức thì toàn bộ 5.000 thẻ theo `#ID`, nghĩa Việt, tiếng Anh, chữ Hán, Pinyin hoặc âm bồi.
+- **5.000 thẻ song ngữ độc nhất (`#1 – #5000`)**: Chia đều 6 cấp độ **HSK 1 / A1** đến **HSK 6 / C2** thành **1.250 ải học** (4 thẻ + 1 câu hỏi thử thách cuối ải).
+- **Học trực diện qua âm bồi + mẹo nhớ**: Hiển thị song song **Nghĩa Việt**, **Tiếng Anh (IPA + Âm bồi)**, **Tiếng Trung (Hán tự + Pinyin + Âm bồi)** và **Mẹo nhớ nhanh**.
+- **Phát âm 1 chạm (`en-US` / `zh-CN`) + chế độ chậm `0.7×`**: Tích hợp Web Speech API tự chọn giọng đọc phù hợp và phím tắt bàn phím (`← / →`, `A`, `T`, `1–3`).
+- **3 chế độ trò chơi phản xạ**:
+  1. **Hỏi Ngu Vô Tận**: Trắc nghiệm song ngữ có lọc cấp độ HSK 1–6.
+  2. **Luyện Tai Nghe**: Nghe phát âm chuẩn/chậm và đoán nghĩa.
+  3. **Ghép Thẻ Siêu Tốc 45s**: Đua tốc độ ghép nghĩa Việt với thẻ song ngữ (`+8s` mỗi vòng).
+- **Tàng Kinh Các 5.000 Thẻ**: Tìm kiếm không dấu tức thì theo `#ID`, nghĩa Việt, Anh, Hán, Pinyin hoặc âm bồi; hỗ trợ đánh dấu thẻ khó và lọc trạng thái học.
 
-## Cách Sử Dụng
-1. Giải nén tệp `hoi-ngu-song-ngu-anh-trung-5000.zip`.
-2. Mở trực tiếp tệp `index.html` bằng bất kỳ trình duyệt web nào trên máy tính hoặc điện thoại (Chrome, Safari, Edge, Firefox) — không cần cài đặt máy chủ hay kết nối mạng.
+## Cấu Trúc Dự Án
+```text
+├── public/
+│   ├── _headers                 # Cache-Control & security headers cho Cloudflare Pages
+│   ├── favicon.svg              # Biểu tượng dấu ấn tối giản
+│   └── manifest.webmanifest     # Cấu hình PWA
+├── scripts/
+│   ├── build.mjs                # Kiểm tra 5.000 thẻ & build thư mục tĩnh dist/
+│   ├── dev-server.mjs           # Máy chủ tĩnh cục bộ phục vụ phát triển & QA
+│   └── prepare-deploy.mjs       # Tính BLAKE3 manifest chuẩn Cloudflare Pages Direct Upload
+├── src/
+│   ├── index.html
+│   ├── styles/
+│   │   ├── tokens.css           # Bảng màu, typography và elevation tokens
+│   │   ├── app.css              # Layout chung, thanh điều hướng & trang chủ
+│   │   └── views.css            # Giao diện thẻ học, mini-game, Tàng Kinh Các & mobile
+│   └── js/
+│       ├── app.js               # Bộ điều khiển trung tâm & phím tắt
+│       ├── core/                # words.js, store.js, audio.js, quiz.js
+│       ├── data/                # levels.js, frames.js, words-hsk1..6.js
+│       └── ui/                  # icons.js, utils.js, render-nav/home/study/games/notebook
+└── tests/
+    ├── words.test.mjs
+    ├── quiz.test.mjs
+    └── store.test.mjs
+```
+
+## Lệnh Phát Triển & Kiểm Thử
+Yêu cầu Node.js >= 20:
+
+```bash
+npm install
+npm test        # Chạy toàn bộ unit tests (node:test)
+npm run build   # Kiểm tra tính toàn vẹn 5.000 thẻ và xuất dist/
+npm run dev     # Chạy máy chủ tĩnh tại http://127.0.0.1:4173
+```
+
+## Triển Khai Cloudflare Pages
+```bash
+npm run build
+npm run prepare:deploy
+```
+Thư mục xuất bản là `dist/`. Các tệp cấu hình `_headers` đi kèm cung cấp `Cache-Control: public, max-age=0, must-revalidate` cùng các HTTP security headers tiêu chuẩn.

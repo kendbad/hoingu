@@ -1,0 +1,47 @@
+:root {
+  --bg-paper: #F7F4EE;
+  --bg-surface: #FFFDF9;
+  --bg-inset: #F1ECE3;
+  --bg-glass: rgba(247, 244, 238, 0.88);
+
+  --bg-en: #F4F6F9;
+  --border-en: rgba(38, 61, 89, 0.12);
+  --ink-en: #2B4562;
+
+  --bg-zh: #FBF4EF;
+  --border-zh: rgba(165, 62, 42, 0.14);
+  --ink-zh: #8F3323;
+
+  --ink-primary: #1F1A17;
+  --ink-secondary: #62574E;
+  --ink-muted: #8A7F75;
+
+  --border-subtle: rgba(44, 34, 24, 0.09);
+  --border-strong: rgba(44, 34, 24, 0.18);
+
+  --accent-vermilion: #C0392B;
+  --accent-vermilion-hover: #A52E22;
+  --accent-vermilion-soft: #FDF1EF;
+  --accent-vermilion-border: rgba(192, 57, 43, 0.24);
+
+  --accent-sage: #2D6A4F;
+  --accent-sage-soft: #EEF6F1;
+  --accent-sage-border: rgba(45, 106, 79, 0.26);
+
+  --accent-ochre: #9A6B1D;
+  --accent-ochre-soft: #FBF5E8;
+  --accent-ochre-border: rgba(173, 122, 37, 0.24);
+
+  --shadow-card: 0 1px 2px rgba(31, 26, 23, 0.04), 0 10px 26px rgba(31, 26, 23, 0.035);
+  --shadow-hover: 0 4px 12px rgba(31, 26, 23, 0.07), 0 14px 30px rgba(31, 26, 23, 0.05);
+  --shadow-float: 0 10px 30px rgba(31, 26, 23, 0.12);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Noto Serif SC", "Songti SC", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}

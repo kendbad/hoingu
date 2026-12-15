@@ -1,0 +1,16 @@
+{
+  "name": "hoingu",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hỏi Ngu Song Ngữ Anh - Trung 5.000 Từ — Học tiếng Anh & tiếng Trung qua âm bồi, mẹo nhớ nhanh và mini-game.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "prepare:deploy": "node scripts/prepare-deploy.mjs"
+  },
+  "devDependencies": {
+    "hash-wasm": "^4.12.0"
+  }
+}
