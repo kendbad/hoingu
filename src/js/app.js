@@ -2,7 +2,7 @@ import { TOTAL_STAGES, getWord } from "./core/words.js";
 import { createStore } from "./core/store.js";
 import { playTone, speakText } from "./core/audio.js";
 import { buildMatchRound, buildOptions, buildStageQuiz, pickFilteredWord } from "./core/quiz.js";
-import { renderMobileNav, renderTopHeader } from "./ui/render-nav.js";
+import { renderQuickSwitch, renderTopHeader } from "./ui/render-nav.js";
 import { renderHome } from "./ui/render-home.js";
 import { renderLevel, renderStage } from "./ui/render-study.js";
 import { renderMatch, renderMiniQuiz } from "./ui/render-games.js";
@@ -290,11 +290,11 @@ function render() {
     ${renderTopHeader(state)}
     <main class="page-wrap">
       ${bodyHtml}
+      ${renderQuickSwitch(state)}
       <footer class="app-footer">
         Mẹo học não cá vàng: Nghe phát âm chuẩn → đọc to âm bồi tiếng Việt → ghép hình ảnh hài hước trong 3 giây.
       </footer>
     </main>
-    ${renderMobileNav(state)}
   `;
 }
 

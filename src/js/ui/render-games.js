@@ -131,10 +131,16 @@ export function renderMatch(store) {
         <p class="page-sub tnum" style="margin-bottom:20px;">
           Tổng điểm: <strong>${state.score} xu</strong> · Kỷ lục cá nhân: <strong>${state.bestMatchRounds} vòng</strong>
         </p>
-        <button type="button" id="restart-match-btn" class="btn btn-primary btn-lg" data-action="restart-match">
-          ${icons.zap()}
-          <span>Chơi lại ván mới 45 giây</span>
-        </button>
+        <div class="study-actions" style="justify-content:center;flex-wrap:wrap;">
+          <button type="button" id="match-end-home-btn" class="btn btn-lg-secondary" data-action="go-home">
+            ${icons.arrowLeft()}
+            <span>Về Trang Chủ</span>
+          </button>
+          <button type="button" id="restart-match-btn" class="btn btn-primary btn-lg" data-action="restart-match">
+            ${icons.zap()}
+            <span>Chơi lại ván mới 45 giây</span>
+          </button>
+        </div>
       </section>
     `;
   }

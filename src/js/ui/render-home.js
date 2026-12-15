@@ -63,6 +63,7 @@ export function renderHome(store) {
         <span class="mode-title">${escapeHtml(m.title)}</span>
         <span class="mode-desc">${escapeHtml(m.desc)}</span>
       </span>
+      <span class="mode-arrow" aria-hidden="true">→</span>
     </button>
   `).join("");
 
@@ -127,6 +128,23 @@ export function renderHome(store) {
         </div>
       </div>
 
+    </section>
+
+    <div class="section-head">
+      <h2 class="section-title">Chế Độ Chơi</h2>
+      <span class="section-note">Chạm là vào ngay</span>
+    </div>
+
+    <div class="mode-grid">
+      ${quickModesHtml}
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title">Chọn Cấp Độ</h2>
+      <span class="section-note tnum">1.250 ải · 4 thẻ/ải</span>
+    </div>
+
+    <div class="utility-panel">
       <div class="utility-row">
         <button type="button" id="random-stage-btn" class="btn btn-sm" data-action="start-random-stage">
           ${icons.shuffle()}
@@ -147,20 +165,6 @@ export function renderHome(store) {
           <button type="submit" id="home-jump-btn" class="btn btn-sm">Đi tới</button>
         </form>
       </div>
-    </section>
-
-    <div class="section-head">
-      <h2 class="section-title">Chơi Nhanh &amp; Tra Từ</h2>
-      <span class="section-note">4 chế độ · Chạm là chơi</span>
-    </div>
-
-    <div class="mode-grid">
-      ${quickModesHtml}
-    </div>
-
-    <div class="section-head">
-      <h2 class="section-title">Chọn Cấp Độ Từ Dễ Đến Khó</h2>
-      <span class="section-note tnum">1.250 ải · 4 thẻ/ải</span>
     </div>
 
     <div class="level-grid">

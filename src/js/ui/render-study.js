@@ -40,7 +40,7 @@ export function renderLevel(store) {
     <div class="crumb-row">
       <button type="button" id="back-home-btn" class="btn" data-action="go-home">
         ${icons.arrowLeft()}
-        <span>Quay lại Trang Chủ</span>
+        <span>Chọn cấp độ khác</span>
       </button>
       <span class="tag-pill tnum">${escapeHtml(meta.tag)} · ${prog.doneStages}/${prog.totalStages} ải</span>
     </div>
