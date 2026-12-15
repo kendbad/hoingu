@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Hỏi Ngu Song Ngữ Anh - Trung 5.000 Từ (Cổ Trang Đan Mây)</title>
+<style>
+  :root {
+    --wood-dark: #4a2e1b;
+    --wood-mid: #6b4423;
+    --wood-light: #8c5a32;
+    --wood-border: #3a2212;
+    --paper-bg: #f8f2e6;
+    --paper-card: #efe4d0;
+    --paper-alt: #e6d7be;
+    --rattan-base: #dfcbb0;
+    --ink-main: #2c1d11;
+    --ink-sub: #6b533b;
+    --cinnabar: #b83b2b;
+    --cinnabar-dark: #8c281b;
+    --jade: #386641;
+    --jade-dark: #25472b;
+    --gold-brass: #c59b27;
+    --gold-light: #f4e6c3;
+    --en-box: #f5ebd6;
+    --zh-box: #f2e2d4;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--rattan-base);
+    /* Họa tiết đan mây màu be (Woven Rattan / Cane Webbing) tự nhiên */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='h' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5ead6'/%3E%3Cstop offset='50%25' stop-color='%23e5d2b5'/%3E%3Cstop offset='100%25' stop-color='%23cbb18c'/%3E%3C/linearGradient%3E%3ClinearGradient id='v' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23f2e6cf'/%3E%3Cstop offset='50%25' stop-color='%23dfcaa8'/%3E%3Cstop offset='100%25' stop-color='%23c4a982'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' fill='%23bfa37a'/%3E%3C!-- Nan ngang --%3E%3Crect x='0' y='1' width='64' height='14' fill='url(%23h)'/%3E%3Crect x='0' y='17' width='64' height='14' fill='url(%23h)'/%3E%3Crect x='0' y='33' width='64' height='14' fill='url(%23h)'/%3E%3Crect x='0' y='49' width='64' height='14' fill='url(%23h)'/%3E%3C!-- Nan dọc đan chéo --%3E%3Crect x='1' y='0' width='14' height='32' fill='url(%23v)'/%3E%3Crect x='33' y='0' width='14' height='32' fill='url(%23v)'/%3E%3Crect x='17' y='16' width='14' height='32' fill='url(%23v)'/%3E%3Crect x='49' y='16' width='14' height='32' fill='url(%23v)'/%3E%3Crect x='1' y='48' width='14' height='16' fill='url(%23v)'/%3E%3Crect x='33' y='48' width='14' height='16' fill='url(%23v)'/%3E%3C!-- Bóng đè nan tạo chiều sâu --%3E%3Crect x='1' y='15' width='14' height='2' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='33' y='15' width='14' height='2' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='17' y='31' width='14' height='2' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='49' y='31' width='14' height='2' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='15' y='17' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='47' y='17' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='31' y='1' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='63' y='1' width='1' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='31' y='33' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='15' y='49' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3Crect x='47' y='49' width='2' height='14' fill='rgba(74,46,27,0.18)'/%3E%3C/svg%3E");
+    background-size: 48px 48px;
+    color: var(--ink-main);
+    min-height: 100vh;
+    padding: 12px 10px 28px;
+  }
+
+  .app-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  /* Khung viền gỗ trắc cổ trang */
+  .wood-frame {
+    background: var(--paper-bg);
+    border: 5px solid var(--wood-mid);
+    outline: 2px solid var(--wood-border);
+    border-radius: 14px;
+    box-shadow:
+      inset 0 0 0 2px var(--gold-brass),
+      0 6px 16px rgba(44, 29, 17, 0.28);
+    position: relative;
+  }
+
+  /* Chốt đồng trang trí góc khung gỗ */
+  .wood-frame::before,
+  .wood-frame::after {
+    content: "❖";
+    position: absolute;
+    font-size: 11px;
+    color: var(--gold-brass);
+    line-height: 1;
+    pointer-events: none;
+  }
+  .wood-frame::before { top: 4px; left: 6px; }
+  .wood-frame::after { top: 4px; right: 6px; }
+
+  /* Thanh điều hướng gỗ phía trên */
+  .top-bar {
+    background: linear-gradient(180deg, #5e3a1e 0%, #472b15 100%);
+    border: 3px solid var(--wood-border);
+    border-radius: 14px;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+    box-shadow:
+      inset 0 1px 0 rgba(255,255,255,0.15),
+      0 5px 12px rgba(44, 29, 17, 0.3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .btn-wood {
+    background: linear-gradient(180deg, #f6ebd4 0%, #e4d1ae 100%);
+    color: var(--ink-main);
+    border: 2px solid var(--wood-border);
+    border-radius: 10px;
+    padding: 7px 11px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 3px 0 var(--wood-border);
+    transition: transform 0.08s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .btn-wood:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--wood-border);
+  }
+
+  .btn-cinnabar {
+    background: linear-gradient(180deg, #c94635 0%, #9e2d1f 100%);
+    color: #fff8eb;
+    border: 2px solid #59160e;
+    box-shadow: 0 3px 0 #59160e;
+  }
+  .btn-cinnabar:active { box-shadow: 0 1px 0 #59160e; }
+
+  .btn-jade {
+    background: linear-gradient(180deg, #477d52 0%, #2f5938 100%);
+    color: #f6f4eb;
+    border: 2px solid #1b3821;
+    box-shadow: 0 3px 0 #1b3821;
+  }
+  .btn-jade:active { box-shadow: 0 1px 0 #1b3821; }
+
+  .btn-brass {
+    background: linear-gradient(180deg, #d8ad38 0%, #b2871c 100%);
+    color: #2c1d11;
+    border: 2px solid #5c4308;
+    box-shadow: 0 3px 0 #5c4308;
+  }
+
+  .stat-pill {
+    background: #331e0f;
+    color: #f4e6c3;
+    border: 1.5px solid var(--gold-brass);
+    border-radius: 20px;
+    padding: 5px 11px;
+    font-size: 13px;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  /* Bảng tiêu đề & tiến độ */
+  .hero-panel {
+    padding: 16px 14px;
+    margin-bottom: 14px;
+  }
+
+  .seal-badge {
+    display: inline-block;
+    background: var(--cinnabar);
+    color: #fff7e8;
+    border: 1.5px solid #ffd993;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .hero-title {
+    font-size: 21px;
+    font-weight: 900;
+    color: var(--wood-dark);
+    margin: 6px 0 4px;
+    line-height: 1.25;
+  }
+
+  .hero-sub {
+    font-size: 13px;
+    color: var(--ink-sub);
+    line-height: 1.4;
+  }
+
+  .progress-wrap {
+    margin-top: 12px;
+    background: var(--paper-alt);
+    border: 1.5px solid var(--wood-light);
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+
+  .progress-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--wood-dark);
+    margin-bottom: 5px;
+  }
+
+  .progress-track {
+    height: 10px;
+    background: #d5c1a1;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--wood-light);
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--cinnabar), var(--gold-brass));
+    width: 0%;
+    transition: width 0.3s ease;
+  }
+
+  /* Thanh nhảy chặng nhanh */
+  .jump-bar {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .input-wood {
+    background: #fffcf5;
+    border: 2px solid var(--wood-light);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-main);
+    outline: none;
+  }
+  .input-wood:focus {
+    border-color: var(--cinnabar);
+  }
+
+  /* Lưới 6 cấp độ HSK 1-6 */
+  .level-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 480px) {
+    .level-grid { grid-template-columns: 1fr; }
+  }
+
+  .level-card {
+    background: var(--paper-bg);
+    border: 3px solid var(--wood-mid);
+    outline: 1.5px solid var(--wood-border);
+    border-radius: 12px;
+    padding: 12px;
+    cursor: pointer;
+    box-shadow: inset 0 0 0 1.5px #d4b886, 0 4px 10px rgba(44, 29, 17, 0.2);
+    transition: transform 0.1s;
+    text-align: left;
+  }
+  .level-card:active {
+    transform: scale(0.98);
+  }
+
+  .level-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+
+  .level-tag {
+    background: var(--wood-dark);
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--gold-brass);
+  }
+
+  .level-name {
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--ink-main);
+    margin-bottom: 3px;
+  }
+
+  .level-desc {
+    font-size: 12px;
+    color: var(--ink-sub);
+    margin-bottom: 8px;
+  }
+
+  /* Danh sách chặng */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  @media (max-width: 440px) {
+    .stage-grid { grid-template-columns: 1fr; }
+  }
+
+  .stage-btn {
+    background: var(--paper-card);
+    border: 2px solid var(--wood-mid);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 2px 0 var(--wood-dark);
+  }
+  .stage-btn.done {
+    background: #e5ecd9;
+    border-color: var(--jade);
+  }
+
+  /* Thẻ học Flashcard */
+  .flashcard {
+    padding: 16px 14px;
+    margin-bottom: 12px;
+  }
+
+  .meaning-banner {
+    background: linear-gradient(180deg, #efe2c6 0%, #e4d1ac 100%);
+    border: 2px solid var(--wood-light);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    margin: 10px 0 12px;
+  }
+
+  .meaning-vi {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--cinnabar-dark);
+    line-height: 1.25;
+  }
+
+  .lang-box {
+    border: 2px solid var(--wood-light);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+  .lang-box.en { background: var(--en-box); }
+  .lang-box.zh { background: var(--zh-box); }
+
+  .lang-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+
+  .lang-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--wood-dark);
+    text-transform: uppercase;
+  }
+
+  .word-main {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--ink-main);
+    line-height: 1.25;
+  }
+
+  .word-sub {
+    font-size: 13px;
+    color: var(--ink-sub);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .phonetic-vi {
+    margin-top: 8px;
+    background: #fffaf0;
+    border: 1.5px dashed var(--cinnabar);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--cinnabar-dark);
+  }
+
+  .mnemonic-box {
+    background: #f4ead2;
+    border: 2px solid var(--gold-brass);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--ink-main);
+  }
+
+  /* Quiz Hỏi Ngu */
+  .quiz-option {
+    width: 100%;
+    text-align: left;
+    background: var(--paper-card);
+    border: 2px solid var(--wood-mid);
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--ink-main);
+    cursor: pointer;
+    box-shadow: 0 3px 0 var(--wood-dark);
+  }
+  .quiz-option.correct {
+    background: #dcead5;
+    border-color: var(--jade);
+    color: var(--jade-dark);
+  }
+  .quiz-option.wrong {
+    background: #f5d6d2;
+    border-color: var(--cinnabar);
+    color: var(--cinnabar-dark);
+  }
+
+  /* Ghép thẻ 45s */
+  .match-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .match-card {
+    background: var(--paper-card);
+    border: 2px solid var(--wood-mid);
+    border-radius: 10px;
+    padding: 10px 8px;
+    min-height: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 800;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 3px 0 var(--wood-dark);
+  }
+  .match-card.selected {
+    background: #f6e3b4;
+    border-color: var(--cinnabar);
+    transform: translateY(-2px);
+  }
+  .match-card.matched {
+    opacity: 0.35;
+    pointer-events: none;
+    background: #dcead5;
+  }
+
+  .footer-tip {
+    margin-top: 14px;
+    background: rgba(74, 46, 27, 0.92);
+    color: #f4e6c3;
+    border: 2px solid var(--gold-brass);
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+  .shake { animation: shake 0.28s ease; }
+</style>
+</head>
+<body>
+<div class="app-wrap" id="app"></div>
+
+<script>
+(function() {
+  "use strict";
+
+  // 1. KHO TỪ LÕI THỰC CHIẾN CHIA ĐỀU 6 CẤP ĐỘ HSK 1-6 / A1-C2
+  const BASE_WORDS = [
+    // HSK 1 / A1 (0..29)
+    { lv: 1, topic: "Chào hỏi", vi: "Xin chào", en: "Hello", ipa: "/həˈləʊ/", enBo: "Hế - lô", zh: "你好", py: "Nǐ hǎo", zhBo: "Nỉ hảo", tip: "Gặp ai cũng 'Nỉ hảo' như đang nỉ non chào hỏi rất hảo tâm." },
+    { lv: 1, topic: "Cảm ơn", vi: "Cảm ơn bạn", en: "Thank you", ipa: "/ˈθæŋk juː/", enBo: "Thén - kiu", zh: "谢谢你", py: "Xièxie nǐ", zhBo: "Xia-xia nỉ", tip: "Cảm ơn rối rít như xe chạy 'xia xia' qua mặt bạn." },
+    { lv: 1, topic: "Xin lỗi", vi: "Xin lỗi", en: "Sorry", ipa: "/ˈsɒri/", enBo: "Xó - rì", zh: "对不起", py: "Duìbuqǐ", zhBo: "Tuây-pu-chỉ", tip: "Làm sai nên 'tôi không dám chỉ' (Tuây-pu-chỉ) ai hết." },
+    { lv: 1, topic: "Tạm biệt", vi: "Tạm biệt", en: "Goodbye", ipa: "/ˌɡʊdˈbaɪ/", enBo: "Gút - bai", zh: "再见", py: "Zàijiàn", zhBo: "Chai-chen", tip: "Hẹn gặp lại nhau trên chuyến tàu 'Chai-chen' lần sau." },
+    { lv: 1, topic: "Đồng ý", vi: "Được / Đồng ý", en: "Okay", ipa: "/əʊˈkeɪ/", enBo: "Ô - kê", zh: "好的", py: "Hǎo de", zhBo: "Hảo tơ", tip: "Cái gì cũng 'Hảo tơ' (tốt thôi) là chốt đơn ngay." },
+    { lv: 1, topic: "Phủ định", vi: "Không phải", en: "No / Not", ipa: "/nɒt/", enBo: "Nót", zh: "不是", py: "Bú shì", zhBo: "Pú sư", tip: "Không phải sư thầy đâu nhé -> 'Pú sư'!" },
+    { lv: 1, topic: "Ăn uống", vi: "Uống nước", en: "Drink water", ipa: "/drɪŋk ˈwɔːtə/", enBo: "Đờ-rinh quó-tờ", zh: "喝水", py: "Hē shuǐ", zhBo: "Hưa suẩy", tip: "Khát khô cổ nên phải 'Hưa suẩy' (húp nước suối)." },
+    { lv: 1, topic: "Ăn uống", vi: "Ăn cơm", en: "Eat rice", ipa: "/iːt raɪs/", enBo: "Ít rai", zh: "吃饭", py: "Chī fàn", zhBo: "Chư phan", tip: "Đến giờ ăn là cứ 'chư phan' (chén sạch phần cơm)." },
+    { lv: 1, topic: "Mua sắm", vi: "Bao nhiêu tiền?", en: "How much?", ipa: "/haʊ mʌtʃ/", enBo: "Hao mắch", zh: "多少钱？", py: "Duōshao qián?", zhBo: "Tua-sảo chén", tip: "Hỏi giá xong chỉ sợ túi không có 'chén' (tiền) trả." },
+    { lv: 1, topic: "Mua sắm", vi: "Đắt quá!", en: "Too expensive!", ipa: "/tuː ɪkˈspensɪv/", enBo: "Tu ích-xpen-xịp", zh: "太贵了！", py: "Tài guì le!", zhBo: "Thai quây lơ", tip: "Đắt đến mức ngất xỉu 'thấy quỳ lạy' (Thai quây lơ)." },
+    { lv: 1, topic: "Cảm xúc", vi: "Tôi thích bạn", en: "I like you", ipa: "/aɪ laɪk juː/", enBo: "Ai lai kiu", zh: "我喜欢你", py: "Wǒ xǐhuan nǐ", zhBo: "Ủa xỉ-hoan nỉ", tip: "Thích quá nên 'Ủa, hỉ hoan nỉ' (vui mừng vì bạn)." },
+    { lv: 1, topic: "Cảm xúc", vi: "Tôi không biết", en: "I don't know", ipa: "/aɪ dəʊnt nəʊ/", enBo: "Ai đôn nâu", zh: "我不知道", py: "Wǒ bù zhīdào", zhBo: "Ủa pu chư-tao", tip: "Hỏi gì cũng lắc đầu 'Ủa, bố chả biết đâu' (pu chư-tao)." },
+    { lv: 1, topic: "Thời gian", vi: "Hôm nay", en: "Today", ipa: "/təˈdeɪ/", enBo: "Tơ-đây", zh: "今天", py: "Jīntiān", zhBo: "Chin-then", tip: "Hôm nay trời đẹp 'chin-then' (chín tầng mây)." },
+    { lv: 1, topic: "Thời gian", vi: "Ngày mai", en: "Tomorrow", ipa: "/təˈmɒrəʊ/", enBo: "Tơ-mó-rồ", zh: "明天", py: "Míngtiān", zhBo: "Mính-then", tip: "Ngày mai bình minh lên gọi là 'Mính-then'." },
+    { lv: 1, topic: "Gia đình", vi: "Bố / Cha", en: "Father / Dad", ipa: "/dæd/", enBo: "Đét", zh: "爸爸", py: "Bàba", zhBo: "Pa-pa", tip: "Cả tiếng Anh, Việt, Trung đều gọi thân thương là Ba / Pa-pa." },
+    { lv: 1, topic: "Gia đình", vi: "Mẹ / Má", en: "Mother / Mom", ipa: "/mɒm/", enBo: "Măm", zh: "妈妈", py: "Māma", zhBo: "Ma-ma", tip: "Đói bụng gọi 'Măm / Ma-ma' là có cơm ăn ngay." },
+    { lv: 1, topic: "Bạn bè", vi: "Bạn bè", en: "Friend", ipa: "/frend/", enBo: "Phờ-ren", zh: "朋友", py: "Péngyou", zhBo: "Phấng-dẩu", tip: "Bạn thân hay rủ nhau đi 'phấn đấu' (Phấng-dẩu)." },
+    { lv: 1, topic: "Địa điểm", vi: "Nhà vệ sinh ở đâu?", en: "Where is the toilet?", ipa: "/weər ɪz ðə ˈtɔɪlət/", enBo: "Que i dơ toi-lét", zh: "厕所在哪里？", py: "Cèsuǒ zài nǎlǐ?", zhBo: "Chưa-sủa chai ná-lỉ", tip: "Đau bụng gấp phải hỏi 'Chưa-sủa' (toilet) ở đâu ngay!" },
+    { lv: 1, topic: "Trạng thái", vi: "Mệt quá", en: "So tired", ipa: "/səʊ ˈtaɪəd/", enBo: "Xâu thai-ợt", zh: "好累", py: "Hǎo lèi", zhBo: "Hảo lây", tip: "Làm việc xong người rũ rượi 'Hảo lây' (lê lết)." },
+    { lv: 1, topic: "Trạng thái", vi: "Đói bụng rồi", en: "I am hungry", ipa: "/aɪ æm ˈhʌŋɡri/", enBo: "Ai em hăng-gờ-ri", zh: "我饿了", py: "Wǒ è le", zhBo: "Ủa ơ lơ", tip: "Đói bụng kêu 'Ủa, ơ lơ...' (bụng réo òng ọc)." },
+    { lv: 1, topic: "Giao tiếp", vi: "Không sao đâu", en: "No problem", ipa: "/nəʊ ˈprɒbləm/", enBo: "Nâu pờ-róp-lầm", zh: "没关系", py: "Méi guānxi", zhBo: "Mấy quan-xì", tip: "Chuyện nhỏ ấy mà, 'mấy quan hệ' gì đâu (Mấy quan-xì)." },
+    { lv: 1, topic: "Học tập", vi: "Học tiếng Trung", en: "Learn Chinese", ipa: "/lɜːn ˌtʃaɪˈniːz/", enBo: "Lơn chai-ni", zh: "学汉语", py: "Xué Hànyǔ", zhBo: "Xế Han-ủy", tip: "Ngồi xếp bằng 'xế' ghế học tiếng Hán (Han-ủy)." },
+    { lv: 1, topic: "Sở thích", vi: "Ngủ ngon", en: "Good night", ipa: "/ɡʊd naɪt/", enBo: "Gút nai", zh: "晚安", py: "Wǎn'ān", zhBo: "Oản-an", tip: "Ăn xong 'oản' (bát cơm) rồi nằm yên bình 'an' giấc." },
+    { lv: 1, topic: "Số đếm", vi: "Một chút thôi", en: "A little bit", ipa: "/ə ˈlɪtl bɪt/", enBo: "Ơ lít-tồ bít", zh: "一点点", py: "Yīdiǎndiǎn", zhBo: "Y-tiẻn-tiẻn", tip: "Xin thêm 'y tí ti' (Y-tiẻn-tiẻn) thôi không xin nhiều." },
+    { lv: 1, topic: "Đồ uống", vi: "Trà sữa", en: "Milk tea", ipa: "/mɪlk tiː/", enBo: "Miu ti", zh: "奶茶", py: "Nǎichá", zhBo: "Nải-chá", tip: "Trà pha với sữa 'nải' (sữa) gọi là 'Nải-chá'." },
+    { lv: 1, topic: "Đồ uống", vi: "Cà phê đá", en: "Iced coffee", ipa: "/aɪst ˈkɒfi/", enBo: "Ai-xờ cóp-phi", zh: "冰咖啡", py: "Bīng kāfēi", zhBo: "Ping kha-phây", tip: "Đá lạnh kêu 'ping' trong ly 'kha-phây' (cà phê)." },
+    { lv: 1, topic: "Thời tiết", vi: "Nóng quá!", en: "So hot!", ipa: "/səʊ hɒt/", enBo: "Xâu hót", zh: "太热了！", py: "Tài rè le!", zhBo: "Thai rưa lơ", tip: "Trời nóng chảy mỡ 'thấy rực lửa' (Thai rưa lơ)." },
+    { lv: 1, topic: "Thời tiết", vi: "Lạnh quá!", en: "So cold!", ipa: "/səʊ kəʊld/", enBo: "Xâu khâu", zh: "太冷了！", py: "Tài lěng le!", zhBo: "Thai lẩng lơ", tip: "Lạnh run cầm cập người 'lẩng lơ' (Thai lẩng lơ)." },
+    { lv: 1, topic: "Tốc độ", vi: "Nhanh lên!", en: "Hurry up!", ipa: "/ˈhʌri ʌp/", enBo: "Hơ-ri ắp", zh: "快点！", py: "Kuài diǎn!", zhBo: "Khoai-tiẻn", tip: "Muốn đi nhanh phải ăn củ 'khoai' lấy sức (Khoai-tiẻn)." },
+    { lv: 1, topic: "Tốc độ", vi: "Chậm thôi", en: "Slow down", ipa: "/sləʊ daʊn/", enBo: "Xờ-lâu đao", zh: "慢一点", py: "Màn yīdiǎn", zhBo: "Man y-tiẻn", tip: "Đi chầm chậm 'man mác' từng chút một (Man y-tiẻn)." },
+
+    // HSK 2 / A2 (30..59)
+    { lv: 2, topic: "Du lịch", vi: "Sân bay", en: "Airport", ipa: "/ˈeəpɔːt/", enBo: "E-pót", zh: "机场", py: "Jīchǎng", zhBo: "Chi-chảng", tip: "Chỗ máy bay (phi cơ) đỗ đầy một 'chảng' sân (Chi-chảng)." },
+    { lv: 2, topic: "Du lịch", vi: "Hộ chiếu", en: "Passport", ipa: "/ˈpɑːspɔːt/", enBo: "Pát-pót", zh: "护照", py: "Hùzhào", zhBo: "Hu-chao", tip: "Giấy tờ 'hộ' thân đi qua cửa khẩu chào hỏi (Hu-chao)." },
+    { lv: 2, topic: "Du lịch", vi: "Khách sạn", en: "Hotel", ipa: "/həʊˈtel/", enBo: "Hô-teo", zh: "酒店", py: "Jiǔdiàn", zhBo: "Chiểu-ten", tip: "Nơi vừa có 'rượu' (chiểu) vừa có chỗ nghỉ (ten)." },
+    { lv: 2, topic: "Giao thông", vi: "Tàu điện ngầm", en: "Subway", ipa: "/ˈsʌbweɪ/", enBo: "Sắp-quây", zh: "地铁", py: "Dìtiě", zhBo: "Ti-thỉa", tip: "Con đường sắt (thiết) chạy ngầm dưới đất (địa) -> Ti-thỉa." },
+    { lv: 2, topic: "Giao thông", vi: "Gọi xe taxi", en: "Take a taxi", ipa: "/teɪk ə ˈtæksi/", enBo: "Thếch ơ tắc-xi", zh: "打车", py: "Dǎchē", zhBo: "Tả-chưa", tip: "Vẫy tay 'tả' xung hữu đột để bắt bằng được xe (Tả-chưa)." },
+    { lv: 2, topic: "Mua sắm", vi: "Giảm giá", en: "Discount", ipa: "/ˈdɪskaʊnt/", enBo: "Đít-cao", zh: "打折", py: "Dǎzhé", zhBo: "Tả-chứa", tip: "Chặt bớt giá xuống cho rẻ hơn gọi là 'Tả-chứa'." },
+    { lv: 2, topic: "Mua sắm", vi: "Thanh toán", en: "Pay the bill", ipa: "/peɪ ðə bɪl/", enBo: "Pây dơ biu", zh: "买单", py: "Mǎidān", zhBo: "Mải-tan", tip: "Ăn xong rút ví 'mua đơn' (Mải-tan) để đi về." },
+    { lv: 2, topic: "Sức khỏe", vi: "Đau đầu", en: "Headache", ipa: "/ˈhedeɪk/", enBo: "Hét-đếch", zh: "头疼", py: "Tóuténg", zhBo: "Thấu-thấng", tip: "Đầu đau nhức nhối 'thấu tận' óc (Thấu-thấng)." },
+    { lv: 2, topic: "Sức khỏe", vi: "Bệnh viện", en: "Hospital", ipa: "/ˈhɒspɪtl/", enBo: "Hót-pi-tồ", zh: "医院", py: "Yīyuàn", zhBo: "Y-doẹn", tip: "Nơi các bác sĩ ngành Y làm việc (Y-doẹn)." },
+    { lv: 2, topic: "Sức khỏe", vi: "Uống thuốc", en: "Take medicine", ipa: "/teɪk ˈmedsn/", enBo: "Thếch mé-đi-xìn", zh: "吃药", py: "Chī yào", zhBo: "Chư dao", tip: "Người Trung gọi uống thuốc là 'ăn thuốc' (Chư dao)." },
+    { lv: 2, topic: "Công việc", vi: "Tăng ca", en: "Work overtime", ipa: "/wɜːk ˈəʊvətaɪm/", enBo: "Quốc âu-vơ-tham", zh: "加班", py: "Jiābān", zhBo: "Che-pan", tip: "Gia tăng thêm ca làm việc (Che-pan)." },
+    { lv: 2, topic: "Công việc", vi: "Nghỉ ngơi", en: "Take a rest", ipa: "/teɪk ə rest/", enBo: "Thếch ơ rét", zh: "休息", py: "Xiūxi", zhBo: "Xiêu-xị", tip: "Mệt đến mức người 'xiêu vẹo' thì phải nghỉ (Xiêu-xị)." },
+    { lv: 2, topic: "Giao tiếp", vi: "Giúp tôi với!", en: "Help me!", ipa: "/help miː/", enBo: "Hép mi", zh: "帮帮我！", py: "Bāngbang wǒ!", zhBo: "Pang-pang ủa", tip: "Hô hoán 'bớ làng nước giúp ủa' (Pang-pang ủa)." },
+    { lv: 2, topic: "Giao tiếp", vi: "Đợi một chút", en: "Wait a moment", ipa: "/weɪt ə ˈməʊmənt/", enBo: "Quây ơ mâu-mần", zh: "等一下", py: "Děng yīxià", zhBo: "Tẩng y-xia", tip: "Đứng ngẩn người 'tẩng tơ' đợi một lát (Tẩng y-xia)." },
+    { lv: 2, topic: "Giao tiếp", vi: "Nói lại lần nữa", en: "Say it again", ipa: "/seɪ ɪt əˈɡen/", enBo: "Xây ít ơ-ghen", zh: "再说一遍", py: "Zài shuō yībiàn", zhBo: "Chai sua y-pen", tip: "Chưa nghe rõ nên xin 'nói lại một phen' (Chai sua y-pen)." },
+    { lv: 2, topic: "Tính cách", vi: "Rất thông minh", en: "Very smart", ipa: "/ˈveri smɑːt/", enBo: "Ve-ri xờ-mát", zh: "很聪明", py: "Hěn cōngmíng", zhBo: "Hẩn thông-mính", tip: "Hẩn thông-mính nghe y hệt 'rất thông minh' luôn!" },
+    { lv: 2, topic: "Tính cách", vi: "Rất chăm chỉ", en: "Hard-working", ipa: "/ˌhɑːd ˈwɜːkɪŋ/", enBo: "Hát quốc-king", zh: "很努力", py: "Hěn nǔlì", zhBo: "Hẩn nủ-li", tip: "Nỗ lực hết mình gọi là 'Hẩn nủ-li'." },
+    { lv: 2, topic: "Công nghệ", vi: "Mật khẩu Wi-Fi", en: "Wi-Fi password", ipa: "/ˈwaɪfaɪ ˈpɑːswɜːd/", enBo: "Quai-phai pát-quốt", zh: "无线密码", py: "Wúxiàn mìmǎ", zhBo: "Ú-xen mi-mả", tip: "Mật mã bí mật không dây (Ú-xen mi-mả)." },
+    { lv: 2, topic: "Công nghệ", vi: "Hết pin rồi", en: "Out of battery", ipa: "/aʊt əv ˈbætri/", enBo: "Ao ợp bát-tơ-ri", zh: "没电了", py: "Méi diàn le", zhBo: "Mấy ten lơ", tip: "Điện thoại sập nguồn vì 'mất điện rồi' (Mấy ten lơ)." },
+    { lv: 2, topic: "Ẩm thực", vi: "Ngon tuyệt vời!", en: "Delicious!", ipa: "/dɪˈlɪʃəs/", enBo: "Đi-lí-sợt", zh: "太好吃了！", py: "Tài hǎochī le!", zhBo: "Thai hảo-chư lơ", tip: "Ăn vào thấy 'tốt cho cái miệng' (Thai hảo-chư lơ)." },
+    { lv: 2, topic: "Ẩm thực", vi: "Đừng bỏ cay", en: "No spicy", ipa: "/nəʊ ˈspaɪsi/", enBo: "Nâu xờ-pai-xi", zh: "不要辣", py: "Bú yào là", zhBo: "Pú dao la", tip: "Ăn cay sợ 'la' hét nên dặn 'Pú dao la' (không cần cay)." },
+    { lv: 2, topic: "Thời gian", vi: "Cuối tuần", en: "Weekend", ipa: "/ˌwiːkˈend/", enBo: "Quých-ken", zh: "周末", py: "Zhōumò", zhBo: "Châu-mua", tip: "Cuối tuần rảnh rỗi đi dạo quanh châu thành mua sắm (Châu-mua)." },
+    { lv: 2, topic: "Thể thao", vi: "Chạy bộ", en: "Running", ipa: "/ˈrʌnɪŋ/", enBo: "Răn-ning", zh: "跑步", py: "Pǎobù", zhBo: "Phảo-pu", tip: "Chạy rảo bước thật nhanh gọi là 'Phảo-pu'." },
+    { lv: 2, topic: "Cảm xúc", vi: "Vui vẻ / Hạnh phúc", en: "Happy", ipa: "/ˈhæpi/", enBo: "Hép-pi", zh: "快乐", py: "Kuàilè", zhBo: "Khoai-lưa", tip: "Vui như được ăn khoai nướng bên bếp lửa (Khoai-lưa)." },
+    { lv: 2, topic: "Thói quen", vi: "Thức dậy sớm", en: "Wake up early", ipa: "/weɪk ʌp ˈɜːli/", enBo: "Quếch ắp ơ-li", zh: "早起", py: "Zǎoqǐ", zhBo: "Chảo-chỉ", tip: "Sáng sớm dậy nấu cháo gà (Chảo-chỉ)." },
+    { lv: 2, topic: "Chỉ đường", vi: "Rẽ trái", en: "Turn left", ipa: "/tɜːn left/", enBo: "Tơn lép", zh: "向左转", py: "Xiàng zuǒ zhuǎn", zhBo: "Xeng chúa choản", tip: "Quẹo sang bên tả (chúa choản)." },
+    { lv: 2, topic: "Chỉ đường", vi: "Rẽ phải", en: "Turn right", ipa: "/tɜːn raɪt/", enBo: "Tơn rai", zh: "向右转", py: "Xiàng yòu zhuǎn", zhBo: "Xeng dâu choản", tip: "Quẹo sang bên hữu (dâu choản)." },
+    { lv: 2, topic: "Chỉ đường", vi: "Đi thẳng", en: "Go straight", ipa: "/ɡəʊ streɪt/", enBo: "Gâu xờ-trết", zh: "一直走", py: "Yīzhí zǒu", zhBo: "Y-trứ chẩu", tip: "Cứ đi một mạch thẳng tắp (Y-trứ chẩu)." },
+    { lv: 2, topic: "Thời tiết", vi: "Trời mưa rồi", en: "It is raining", ipa: "/ɪt ɪz ˈreɪnɪŋ/", enBo: "Ít i rên-ning", zh: "下雨了", py: "Xiàyǔ le", zhBo: "Xia-ủy lơ", tip: "Nước từ trên trời sa xuống (Xia-ủy lơ)." },
+    { lv: 2, topic: "Màu sắc", vi: "Màu đỏ may mắn", en: "Lucky red", ipa: "/ˈlʌki red/", enBo: "Lắc-ki rét", zh: "红色", py: "Hóngsè", zhBo: "Húng-xưa", tip: "Sắc hồng đỏ rực rỡ (Húng-xưa)." },
+
+    // HSK 3 / B1 (60..89)
+    { lv: 3, topic: "Đời sống", vi: "Chuyển nhà", en: "Move house", ipa: "/muːv haʊs/", enBo: "Mu hao", zh: "搬家", py: "Bānjiā", zhBo: "Pan-che", tip: "Bưng bê đồ đạc cả gia đình đi nơi khác (Pan-che)." },
+    { lv: 3, topic: "Tâm lý", vi: "Đừng lo lắng", en: "Don't worry", ipa: "/dəʊnt ˈwʌri/", enBo: "Đôn qua-ri", zh: "别担心", py: "Bié dānxīn", zhBo: "Pía tan-xin", tip: "Đừng để tâm tư tan nát lo âu (Pía tan-xin)." },
+    { lv: 3, topic: "Tâm lý", vi: "Tôi rất hồi hộp", en: "I feel nervous", ipa: "/aɪ fiːl ˈnɜːvəs/", enBo: "Ai phiu nơ-vợt", zh: "我很紧张", py: "Wǒ hěn jǐnzhāng", zhBo: "Ủa hẩn chỉn-chang", tip: "Căng thẳng như dây đàn kéo chặt (Hẩn chỉn-chang)." },
+    { lv: 3, topic: "Tâm lý", vi: "Cố lên nhé!", en: "Keep going! / Cheer up!", ipa: "/kiːp ˈɡəʊɪŋ/", enBo: "Kíp gâu-inh", zh: "加油！", py: "Jiāyóu!", zhBo: "Che-dấu", tip: "Đổ thêm dầu vào động cơ để chạy bứt tốc (Che-dấu)!" },
+    { lv: 3, topic: "Công sở", vi: "Họp hành", en: "Have a meeting", ipa: "/hæv ə ˈmiːtɪŋ/", enBo: "Hép ơ mít-tinh", zh: "开会", py: "Kāihuì", zhBo: "Khai-huây", tip: "Mở cuộc hội nghị (Khai-huây)." },
+    { lv: 3, topic: "Công sở", vi: "Gửi email", en: "Send an email", ipa: "/send ən ˈiːmeɪl/", enBo: "Xen ân i-meo", zh: "发邮件", py: "Fā yóujiàn", zhBo: "Pha dẩu-chen", tip: "Phát thư điện tử đi (Pha dẩu-chen)." },
+    { lv: 3, topic: "Tài chính", vi: "Tiết kiệm tiền", en: "Save money", ipa: "/seɪv ˈmʌni/", enBo: "Xếp măn-ni", zh: "省钱", py: "Shěngqián", zhBo: "Sẩng-chén", tip: "Bớt chi tiêu để giữ tiền lại (Sẩng-chén)." },
+    { lv: 3, topic: "Học tập", vi: "Ôn tập bài cũ", en: "Review lessons", ipa: "/rɪˈvjuː ˈlesnz/", enBo: "Rì-viu lét-sần", zh: "复习", py: "Fùxí", zhBo: "Phu-xí", tip: "Phục hồi lại kiến thức đã học (Phu-xí)." },
+    { lv: 3, topic: "Giao tiếp", vi: "Thật sự là vậy sao?", en: "Really?", ipa: "/ˈrɪəli/", enBo: "Ria-li", zh: "真的吗？", py: "Zhēn de ma?", zhBo: "Trân tơ ma", tip: "Hỏi xem chuyện có chân thật không (Trân tơ ma)." },
+    { lv: 3, topic: "Kế hoạch", vi: "Quyết định rồi", en: "Decided", ipa: "/dɪˈsaɪdɪd/", enBo: "Đi-xai-địt", zh: "决定了", py: "Juédìng le", zhBo: "Chuế-tinh lơ", tip: "Chốt hạ định đoạt xong xuôi (Chuế-tinh lơ)." },
+    { lv: 3, topic: "Giao tiếp", vi: "Chúc mừng bạn!", en: "Congratulations!", ipa: "/kənˌɡrætʃuˈleɪʃnz/", enBo: "Cơn-gờ-rét-chu-lây-sần", zh: "恭喜你！", py: "Gōngxǐ nǐ!", zhBo: "Cung-xỉ nỉ", tip: "Cung hỷ phát tài, chúc mừng bạn (Cung-xỉ nỉ)." },
+    { lv: 3, topic: "Đời sống", vi: "Dọn dẹp phòng", en: "Clean the room", ipa: "/kliːn ðə ruːm/", enBo: "Cờ-lin dơ rum", zh: "打扫房间", py: "Dǎsǎo fángjiān", zhBo: "Tả-sảo pháng-chen", tip: "Quét dọn sạch sẽ gian phòng (Tả-sảo pháng-chen)." },
+    { lv: 3, topic: "Tình cảm", vi: "Chăm sóc bản thân", en: "Take care of yourself", ipa: "/teɪk keər əv jɔːˈself/", enBo: "Thếch ke ợp do-xeo", zh: "照顾自己", py: "Zhàogù zìjǐ", zhBo: "Chao-cu chư-chỉ", tip: "Chiếu cố giữ gìn cho chính mình (Chao-cu chư-chỉ)." },
+    { lv: 3, topic: "Lựa chọn", vi: "So sánh giá cả", en: "Compare prices", ipa: "/kəmˈpeə ˈpraɪsɪz/", enBo: "Cơm-pe pờ-rai-xịt", zh: "比较价格", py: "Bǐjiào jiàgé", zhBo: "Pỉ-cheo che-cứa", tip: "Tỉ thí so sánh giá cả từng món (Pỉ-cheo che-cứa)." },
+    { lv: 3, topic: "Thái độ", vi: "Rất nghiêm túc", en: "Very serious", ipa: "/ˈveri ˈsɪəriəs/", enBo: "Ve-ri xia-ri-ợt", zh: "很认真", py: "Hěn rènzhēn", zhBo: "Hẩn rân-trân", tip: "Làm việc nhận chân, tỉ mỉ từng chút (Hẩn rân-trân)." },
+    { lv: 3, topic: "Môi trường", vi: "Bảo vệ môi trường", en: "Protect environment", ipa: "/prəˈtekt ɪnˈvaɪrənmənt/", enBo: "Pờ-rô-tếch in-vai-rơn-mần", zh: "保护环境", py: "Bǎohù huánjìng", zhBo: "Pảo-hu hoán-ching", tip: "Bảo hộ hoàn cảnh xung quanh chúng ta (Pảo-hu hoán-ching)." },
+    { lv: 3, topic: "Thói quen", vi: "Thức khuya", en: "Stay up late", ipa: "/steɪ ʌp leɪt/", enBo: "Xờ-tây ắp lết", zh: "熬夜", py: "Áoyè", zhBo: "Áo-dê", tip: "Nấu đêm thức trắng như hầm canh (Áo-dê)." },
+    { lv: 3, topic: "Giao tiếp", vi: "Hiểu lầm rồi", en: "Misunderstanding", ipa: "/ˌmɪsʌndəˈstændɪŋ/", enBo: "Mít-ăn-đơ-xờ-ten-đinh", zh: "误会了", py: "Wùhuì le", zhBo: "U-huây lơ", tip: "Ngộ nhận hiểu sai ý nhau (U-huây lơ)." },
+    { lv: 3, topic: "Sự kiện", vi: "Tham gia hoạt động", en: "Join activity", ipa: "/dʒɔɪn ækˈtɪvəti/", enBo: "Gioi ác-ti-vi-ti", zh: "参加活动", py: "Cānjiā huódòng", zhBo: "Chan-che húa-tung", tip: "Tham gia vào các hoạt động sôi nổi (Chan-che húa-tung)." },
+    { lv: 3, topic: "Kỹ năng", vi: "Giải quyết vấn đề", en: "Solve the problem", ipa: "/sɒlv ðə ˈprɒbləm/", enBo: "Xôn dơ pờ-róp-lầm", zh: "解决问题", py: "Jiějué wèntí", zhBo: "Chỉa-chuế uân-thí", tip: "Cởi nút thắt giải quyết vấn đề (Chỉa-chuế uân-thí)." },
+    { lv: 3, topic: "Thể chất", vi: "Tập thể dục", en: "Work out", ipa: "/wɜːk aʊt/", enBo: "Quốc ao", zh: "锻炼身体", py: "Duànliàn shēntǐ", zhBo: "Toan-len sân-thỉ", tip: "Tôi luyện thân thể cho dẻo dai (Toan-len sân-thỉ)." },
+    { lv: 3, topic: "Trải nghiệm", vi: "Rất thú vị", en: "Very interesting", ipa: "/ˈveri ˈɪntrəstɪŋ/", enBo: "Ve-ri in-tơ-rét-tinh", zh: "很有意思", py: "Hěn yǒu yìsi", zhBo: "Hẩn dẩu y-xư", tip: "Có nhiều ý tứ hay ho (Hẩn dẩu y-xư)." },
+    { lv: 3, topic: "Kỷ luật", vi: "Đúng giờ", en: "On time", ipa: "/ɒn taɪm/", enBo: "On tham", zh: "准时", py: "Zhǔnshí", zhBo: "Chuẩn-sứ", tip: "Chuẩn xác từng giờ từng phút (Chuẩn-sứ)." },
+    { lv: 3, topic: "Văn hóa", vi: "Thói quen sinh hoạt", en: "Living habit", ipa: "/ˈlɪvɪŋ ˈhæbɪt/", enBo: "Li-vinh hé-bịt", zh: "生活习惯", py: "Shēnghuó xíguàn", zhBo: "Sâng-húa xí-koan", tip: "Tập quán trong sinh hoạt hằng ngày (Sâng-húa xí-koan)." },
+    { lv: 3, topic: "Giao tiếp", vi: "Giữ liên lạc nhé", en: "Keep in touch", ipa: "/kiːp ɪn tʌtʃ/", enBo: "Kíp in tắt-chờ", zh: "保持联系", py: "Bǎochí liánxì", zhBo: "Pảo-trứ lén-xi", tip: "Bảo trì mối liên hệ với nhau (Pảo-trứ lén-xi)." },
+    { lv: 3, topic: "Tình huống", vi: "Đột nhiên xảy ra", en: "Suddenly", ipa: "/ˈsʌdənli/", enBo: "Xắt-đần-li", zh: "突然", py: "Tūrán", zhBo: "Thu-rán", tip: "Đột nhiên ập tới không báo trước (Thu-rán)." },
+    { lv: 3, topic: "Mục tiêu", vi: "Cơ hội tốt", en: "Good opportunity", ipa: "/ɡʊd ˌɒpəˈtjuːnəti/", enBo: "Gút óp-pơ-tiu-nơ-ti", zh: "好机会", py: "Hǎo jīhuì", zhBo: "Hảo chi-huây", tip: "Thời cơ hội tụ cực tốt (Hảo chi-huây)." },
+    { lv: 3, topic: "Tự tin", vi: "Tin tưởng bản thân", en: "Believe in yourself", ipa: "/bɪˈliːv ɪn jɔːˈself/", enBo: "Bi-líp in do-xeo", zh: "相信自己", py: "Xiāngxìn zìjǐ", zhBo: "Xeng-xin chư-chỉ", tip: "Tương tín vào chính bản thân mình (Xeng-xin chư-chỉ)." },
+    { lv: 3, topic: "Thư giãn", vi: "Thả lỏng tâm trí", en: "Relax", ipa: "/rɪˈlæks/", enBo: "Rì-lắc", zh: "放松一下", py: "Fàngsōng yīxià", zhBo: "Phang-xung y-xia", tip: "Phóng thích sự căng thẳng cho nhẹ nhõm (Phang-xung y-xia)." },
+    { lv: 3, topic: "Sắp xếp", vi: "Chuẩn bị sẵn sàng", en: "Get ready", ipa: "/ɡet ˈredi/", enBo: "Ghét rét-đi", zh: "准备好了", py: "Zhǔnbèi hǎo le", zhBo: "Chuẩn-pây hảo lơ", tip: "Chuẩn bị đâu vào đấy hết rồi (Chuẩn-pây hảo lơ)." },
+
+    // HSK 4 / B2 (90..119)
+    { lv: 4, topic: "Tâm lý", vi: "Trì hoãn công việc", en: "Procrastinate", ipa: "/prəˈkræstɪneɪt/", enBo: "Pờ-rô-crát-ti-nết", zh: "拖延", py: "Tuōyán", zhBo: "Thua-dén", tip: "Kéo dài dây dưa mãi rồi cũng 'thua' (Thua-dén)." },
+    { lv: 4, topic: "Kinh doanh", vi: "Thương lượng hợp đồng", en: "Negotiate", ipa: "/nɪˈɡəʊʃieɪt/", enBo: "Nì-gâu-si-ết", zh: "谈判", py: "Tánpàn", zhBo: "Thán-phan", tip: "Đàm phán qua lại để chốt điều khoản (Thán-phan)." },
+    { lv: 4, topic: "Phát triển", vi: "Tích lũy kinh nghiệm", en: "Accumulate experience", ipa: "/əˈkjuːmjəleɪt/", enBo: "Ơ-kiu-miu-lết", zh: "积累经验", py: "Jīlěi jīngyàn", zhBo: "Chi-lẩy ching-den", tip: "Tích tiểu thành đại, góp nhặt kinh nghiệm (Chi-lẩy ching-den)." },
+    { lv: 4, topic: "Tư duy", vi: "Thay đổi góc nhìn", en: "Change perspective", ipa: "/tʃeɪndʒ pəˈspektɪv/", enBo: "Chên pơ-xờ-pếch-tịp", zh: "换个角度", py: "Huàn gè jiǎodù", zhBo: "Hoan cưa chẻo-tu", tip: "Hoán đổi sang một góc độ khác để nhìn (Hoan cưa chẻo-tu)." },
+    { lv: 4, topic: "Công việc", vi: "Hiệu suất làm việc", en: "Work efficiency", ipa: "/wɜːk ɪˈfɪʃnsi/", enBo: "Quốc i-phi-sần-xi", zh: "工作效率", py: "Gōngzuò xiàolǜ", zhBo: "Cung-chua xeo-lủy", tip: "Tỷ lệ hiệu quả của công tác (Cung-chua xeo-lủy)." },
+    { lv: 4, topic: "Giao tiếp", vi: "Thuyết phục người khác", en: "Persuade others", ipa: "/pəˈsweɪd ˈʌðəz/", enBo: "Pơ-xờ-quết a-đờ", zh: "说服别人", py: "Shuōfú biérén", zhBo: "Sua-phú pía-rấn", tip: "Nói cho người ta tâm phục khẩu phục (Sua-phú pía-rấn)." },
+    { lv: 4, topic: "Tài chính", vi: "Đầu tư thông minh", en: "Smart investment", ipa: "/smɑːt ɪnˈvestmənt/", enBo: "Xờ-mát in-vét-mần", zh: "明智投资", py: "Míngzhì tóuzī", zhBo: "Mính-trư thấu-chư", tip: "Bỏ tư bản một cách sáng suốt (Mính-trư thấu-chư)." },
+    { lv: 4, topic: "Cảm xúc", vi: "Thất vọng tràn trề", en: "Disappointed", ipa: "/ˌdɪsəˈpɔɪntɪd/", enBo: "Đít-xơ-poi-tịt", zh: "非常失望", py: "Fēicháng shīwàng", zhBo: "Phây-tráng sư-oang", tip: "Đánh mất hết kỳ vọng ban đầu (Phây-tráng sư-oang)." },
+    { lv: 4, topic: "Tự chủ", vi: "Kiểm soát cảm xúc", en: "Control emotions", ipa: "/kənˈtrəʊl ɪˈməʊʃnz/", enBo: "Cơn-trôn i-mâu-sần", zh: "控制情绪", py: "Kòngzhì qíngxù", zhBo: "Khung-trư chính-xuy", tip: "Khống chế được dòng cảm xúc bên trong (Khung-trư chính-xuy)." },
+    { lv: 4, topic: "Xã hội", vi: "Áp lực cạnh tranh", en: "Competitive pressure", ipa: "/kəmˈpetətɪv ˈpreʃə/", enBo: "Cơm-pe-tơ-tịp pờ-rét-sờ", zh: "竞争压力", py: "Jìngzhēng yālì", zhBo: "Ching-trâng da-li", tip: "Áp lực từ cuộc đua tranh giành (Ching-trâng da-li)." },
+    { lv: 4, topic: "Phân tích", vi: "Phân tích nguyên nhân", en: "Analyze the cause", ipa: "/ˈænəlaɪz ðə kɔːz/", enBo: "É-nơ-lai dơ co", zh: "分析原因", py: "Fēnxī yuányīn", zhBo: "Phân-xi doén-in", tip: "Mổ xẻ tìm ra nguyên nhân gốc rễ (Phân-xi doén-in)." },
+    { lv: 4, topic: "Trách nhiệm", vi: "Gánh vác trách nhiệm", en: "Take responsibility", ipa: "/teɪk rɪˌspɒnsəˈbɪləti/", enBo: "Thếch rì-xờ-pon-xơ-bi-lơ-ti", zh: "承担责任", py: "Chéngdān zérèn", zhBo: "Trấng-tan chứa-rân", tip: "Đứng ra đảm đương trách nhiệm (Trấng-tan chứa-rân)." },
+    { lv: 4, topic: "Khởi nghiệp", vi: "Khởi nghiệp từ đầu", en: "Start a business", ipa: "/stɑːt ə ˈbɪznəs/", enBo: "Xờ-tát ơ bi-di-nịt", zh: "白手起家", py: "Báishǒu qǐjiā", zhBo: "Pái-sẩu chỉ-che", tip: "Hai bàn tay trắng gây dựng cơ đồ (Pái-sẩu chỉ-che)." },
+    { lv: 4, topic: "Giao tiếp", vi: "Tôn trọng lẫn nhau", en: "Mutual respect", ipa: "/ˈmjuːtʃuəl rɪˈspekt/", enBo: "Miu-chu-ồ rì-xờ-pếch", zh: "互相尊重", py: "Hùxiāng zūnzhòng", zhBo: "Hu-xeng tuân-trung", tip: "Qua lại tôn trọng lẫn nhau (Hu-xeng tuân-trung)." },
+    { lv: 4, topic: "Sáng tạo", vi: "Phá vỡ giới hạn", en: "Break the limit", ipa: "/breɪk ðə ˈlɪmɪt/", enBo: "Bờ-rếch dơ li-mịt", zh: "突破极限", py: "Tūpò jíxiàn", zhBo: "Thu-phua chí-xen", tip: "Đột phá vượt qua cực hạn bản thân (Thu-phua chí-xen)." },
+    { lv: 4, topic: "Thời gian", vi: "Quý trọng thời gian", en: "Cherish time", ipa: "/ˈtʃerɪʃ taɪm/", enBo: "Che-rít tham", zh: "珍惜时间", py: "Zhēnxī shíjiān", zhBo: "Trân-xi sứ-chen", tip: "Trân quý từng khoảnh khắc thời gian (Trân-xi sứ-chen)." },
+    { lv: 4, topic: "Nhận thức", vi: "Tự biết mình", en: "Self-awareness", ipa: "/ˌself əˈweənəs/", enBo: "Xeo ơ-que-nịt", zh: "自知之明", py: "Zìzhī zhī míng", zhBo: "Chư-trư trư mính", tip: "Sự sáng suốt tự hiểu rõ bản thân (Chư-trư trư mính)." },
+    { lv: 4, topic: "Thích nghi", vi: "Thích nghi hoàn cảnh", en: "Adapt to environment", ipa: "/əˈdæpt/", enBo: "Ơ-đép", zh: "适应环境", py: "Shìyìng huánjìng", zhBo: "Sư-ing hoán-ching", tip: "Ứng biến phù hợp với môi trường (Sư-ing hoán-ching)." },
+    { lv: 4, topic: "Hợp tác", vi: "Hợp tác đôi bên cùng lợi", en: "Win-win cooperation", ipa: "/wɪn wɪn/", enBo: "Quyn-quyn", zh: "合作共赢", py: "Hézuò gòngyíng", zhBo: "Hứa-chua cung-ính", tip: "Chung tay hợp tác để cùng thắng (Hứa-chua cung-ính)." },
+    { lv: 4, topic: "Kiên trì", vi: "Kiên trì đến cùng", en: "Persist to the end", ipa: "/pəˈsɪst/", enBo: "Pơ-xít", zh: "坚持到底", py: "Jiānchí dàodǐ", zhBo: "Chen-trứ tao-tỉ", tip: "Giữ vững ý chí tới tận đáy cùng (Chen-trứ tao-tỉ)." },
+    { lv: 4, topic: "Đánh giá", vi: "Đánh giá khách quan", en: "Objective evaluation", ipa: "/əbˈdʒektɪv/", enBo: "Ọp-giếch-tịp", zh: "客观评价", py: "Kèguān píngjià", zhBo: "Khưa-koan phính-che", tip: "Nhìn nhận bình giá một cách khách quan (Khưa-koan phính-che)." },
+    { lv: 4, topic: "Tập trung", vi: "Toàn tâm toàn ý", en: "Wholeheartedly", ipa: "/ˌhəʊlˈhɑːtɪdli/", enBo: "Hâu-hát-tịt-li", zh: "全心全意", py: "Quánxīn quányì", zhBo: "Choén-xin choén-y", tip: "Dồn trọn cả trái tim và ý chí (Choén-xin choén-y)." },
+    { lv: 4, topic: "Quyết đoán", vi: "Do dự không quyết", en: "Hesitate", ipa: "/ˈhezɪteɪt/", enBo: "Hé-di-tết", zh: "犹豫不决", py: "Yóuyù bù jué", zhBo: "Dẩu-uy pu chuế", tip: "Lưỡng lự như con thú nghi ngờ không dám bước (Dẩu-uy pu chuế)." },
+    { lv: 4, topic: "Bản lĩnh", vi: "Bình tĩnh ứng phó", en: "Stay calm", ipa: "/steɪ kɑːm/", enBo: "Xờ-tây cam", zh: "冷静应对", py: "Lěngjìng yìngduì", zhBo: "Lẩng-ching ing-tuây", tip: "Giữ cái đầu lạnh tĩnh tại đối đáp (Lẩng-ching ing-tuây)." },
+    { lv: 4, topic: "Tri thức", vi: "Mở mang tầm mắt", en: "Broaden horizons", ipa: "/ˈbrɔːdn həˈraɪznz/", enBo: "Bờ-ró-đần hơ-rai-dần", zh: "开阔眼界", py: "Kāikuò yǎnjiè", zhBo: "Khai-khua dẻn-che", tip: "Mở rộng biên giới của đôi mắt (Khai-khua dẻn-che)." },
+    { lv: 4, topic: "Giao tiếp", vi: "Khéo ăn khéo nói", en: "Eloquent", ipa: "/ˈeləkwənt/", enBo: "É-lơ-quần", zh: "能说会道", py: "Néngshuō huìdào", zhBo: "Nấng-sua huây-tao", tip: "Tài ăn nói lưu loát dẫn dắt câu chuyện (Nấng-sua huây-tao)." },
+    { lv: 4, topic: "Tài chính", vi: "Chi tiêu hợp lý", en: "Reasonable spending", ipa: "/ˈriːznəbl/", enBo: "Ri-dần-nơ-bồ", zh: "合理消费", py: "Hélǐ xiāofèi", zhBo: "Hứa-lỉ xeo-phây", tip: "Tiêu phí thuận theo lẽ phải (Hứa-lỉ xeo-phây)." },
+    { lv: 4, topic: "Công nghệ", vi: "Trí tuệ nhân tạo", en: "Artificial intelligence", ipa: "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/", enBo: "A-ti-phi-sồ in-te-li-giần", zh: "人工智能", py: "Réngōng zhìnéng", zhBo: "Rấn-cung trư-nấng", tip: "Trí năng do con người chế tạo ra (Rấn-cung trư-nấng)." },
+    { lv: 4, topic: "Cân bằng", vi: "Cân bằng cuộc sống", en: "Work-life balance", ipa: "/wɜːk laɪf ˈbæləns/", enBo: "Quốc lai be-lần", zh: "生活平衡", py: "Shēnghuó pínghéng", zhBo: "Sâng-húa phính-hấng", tip: "Giữ thăng bằng cho nhịp sống (Sâng-húa phính-hấng)." },
+    { lv: 4, topic: "Mục tiêu", vi: "Nỗ lực không ngừng", en: "Relentless effort", ipa: "/rɪˈlentləs ˈefət/", enBo: "Rì-len-lịt é-phợt", zh: "不懈努力", py: "Búxiè nǔlì", zhBo: "Pú-xia nủ-li", tip: "Cố gắng không chút lơi lỏng (Pú-xia nủ-li)." },
+
+    // HSK 5 / C1 (120..149)
+    { lv: 5, topic: "Thành ngữ", vi: "Một mũi tên trúng hai đích", en: "Kill two birds with one stone", ipa: "/kɪl tuː bɜːdz/", enBo: "Kiu tu bớt", zh: "一举两得", py: "Yījǔ liǎngdé", zhBo: "Y-chủy lẻng-tứa", tip: "Một hành động mà thu được hai cái lợi (Y-chủy lẻng-tứa)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Nhập gia tùy tục", en: "When in Rome", ipa: "/wen ɪn rəʊm/", enBo: "Quen in rôm", zh: "入乡随俗", py: "Rùxiāng suísú", zhBo: "Ru-xeng suấy-xú", tip: "Vào làng nào thì theo phong tục làng đó (Ru-xeng suấy-xú)." },
+    { lv: 5, topic: "Chiến lược", vi: "Nhìn xa trông rộng", en: "Farsighted", ipa: "/ˌfɑːˈsaɪtɪd/", enBo: "Pha-xai-tịt", zh: "高瞻远瞩", py: "Gāozhān yuǎnzhǔ", zhBo: "Cao-tran doẻn-trủ", tip: "Đứng trên cao phóng tầm mắt nhìn ra xa (Cao-tran doẻn-trủ)." },
+    { lv: 5, topic: "Tâm lý", vi: "Thản nhiên đối mặt", en: "Face calmly", ipa: "/feɪs ˈkɑːmli/", enBo: "Phây cam-li", zh: "坦然面对", py: "Tǎnrán miànduì", zhBo: "Thản-rán men-tuây", tip: "Lòng dạ thản nhiên đối diện sự đời (Thản-rán men-tuây)." },
+    { lv: 5, topic: "Triết lý", vi: "Trong cái rủi có cái may", en: "Blessing in disguise", ipa: "/ˈblesɪŋ ɪn dɪsˈɡaɪz/", enBo: "Bờ-lét-xinh in đít-gai", zh: "塞翁失马", py: "Sàiwēng shīmǎ", zhBo: "Sai-uâng sư-mả", tip: "Ông lão biên ải mất ngựa hóa ra lại là phúc (Sai-uâng sư-mả)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Nước đến chân mới nhảy", en: "Last-minute rush", ipa: "/lɑːst ˈmɪnɪt rʌʃ/", enBo: "Lát mi-nịt rắt", zh: "临阵磨枪", py: "Línzhèn móqiāng", zhBo: "Lín-trân múa-cheng", tip: "Ra tới trận tiền rồi mới vội vàng mài giáo (Lín-trân múa-cheng)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Nói được làm được", en: "Practice what you preach", ipa: "/ˈpræktɪs/", enBo: "Pờ-rác-tịt", zh: "言行一致", py: "Yánxíng yīzhì", zhBo: "Dén-xính y-trư", tip: "Lời nói và hành động đồng nhất với nhau (Dén-xính y-trư)." },
+    { lv: 5, topic: "Tư duy", vi: "Suy nghĩ thấu đáo", en: "Deliberate carefully", ipa: "/dɪˈlɪbəreɪt/", enBo: "Đi-li-bơ-rết", zh: "深思熟虑", py: "Shēnsī shúlǜ", zhBo: "Sân-xư sú-luy", tip: "Nghĩ sâu tính kỹ chín chắn (Sân-xư sú-luy)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Kiên trì sẽ thành công", en: "Where there's a will", ipa: "/weə ðeəz ə wɪl/", enBo: "Que de ơ quyn", zh: "有志者事竟成", py: "Yǒuzhìzhě shì jìng chéng", zhBo: "Dẩu-trư-trửa sư ching trấng", tip: "Người có chí lớn ắt làm nên nghiệp (Dẩu-trư-trửa sư ching trấng)." },
+    { lv: 5, topic: "Kinh doanh", vi: "Độc nhất vô nhị", en: "Unique / One of a kind", ipa: "/juˈniːk/", enBo: "Diu-ních", zh: "独一无二", py: "Dúyī wú'èr", zhBo: "Tú-y ú-ơ", tip: "Chỉ có một mà không có hai trên đời (Tú-y ú-ơ)." },
+    { lv: 5, topic: "Xã hội", vi: "Không hẹn mà gặp", en: "Coincidentally", ipa: "/kəʊˌɪnsɪˈdentəli/", enBo: "Cầu-in-xi-đen-tồ-li", zh: "不约而同", py: "Bùyuē'értóng", zhBo: "Pú-duê-ớ-thúng", tip: "Chẳng hẹn trước mà cùng chung hành động (Pú-duê-ớ-thúng)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Tự lực cánh sinh", en: "Self-reliance", ipa: "/ˌself rɪˈlaɪəns/", enBo: "Xeo rì-lai-ần", zh: "自力更生", py: "Zìlì gēngshēng", zhBo: "Chư-li câng-sâng", tip: "Dựa vào sức mình mà vươn lên (Chư-li câng-sâng)." },
+    { lv: 5, topic: "Giao tiếp", vi: "Đi thẳng vào vấn đề", en: "Get straight to the point", ipa: "/ɡet streɪt tuː ðə pɔɪnt/", enBo: "Ghét xờ-trết tu dơ poi", zh: "开门见山", py: "Kāimén jiànshān", zhBo: "Khai-mấn chen-san", tip: "Mở cửa ra là thấy ngay ngọn núi trước mặt (Khai-mấn chen-san)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Họa vô đơn chí", en: "Misfortunes never come singly", ipa: "/mɪsˈfɔːtʃuːnz/", enBo: "Mít-pho-chùn", zh: "雪上加霜", py: "Xuěshàng jiāshuāng", zhBo: "Xuể-sang che-soang", tip: "Trên tuyết lại phủ thêm sương giá (Xuể-sang che-soang)." },
+    { lv: 5, topic: "Tâm lý", vi: "Bình thản tự tại", en: "Serene and composed", ipa: "/səˈriːn/", enBo: "Xơ-rin", zh: "泰然自若", py: "Tàirán zìruò", zhBo: "Thai-rán chư-rua", tip: "Vững vàng như núi Thái Sơn (Thai-rán chư-rua)." },
+    { lv: 5, topic: "Học vấn", vi: "Học hỏi không ngừng", en: "Lifelong learning", ipa: "/ˈlaɪflɒŋ ˈlɜːnɪŋ/", enBo: "Lai-long lơn-ninh", zh: "学无止境", py: "Xuéwú zhǐjìng", zhBo: "Xuế-ú trỉ-ching", tip: "Sự học không bao giờ có điểm dừng (Xuế-ú trỉ-ching)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Mưa dầm thấm lâu", en: "Slow and steady wins", ipa: "/sləʊ ænd ˈstedi/", enBo: "Xờ-lâu en xờ-tét-đi", zh: "水滴石穿", py: "Shuǐdī shíchuān", zhBo: "Suẩy-ti sứ-choan", tip: "Nước nhỏ từng giọt lâu ngày cũng xuyên thủng đá (Suẩy-ti sứ-choan)." },
+    { lv: 5, topic: "Ứng xử", vi: "Biết người biết ta", en: "Know yourself and your enemy", ipa: "/nəʊ jɔːˈself/", enBo: "Nâu do-xeo", zh: "知己知彼", py: "Zhījǐ zhībǐ", zhBo: "Trư-chỉ trư-pỉ", tip: "Hiểu rõ mình và hiểu rõ đối phương (Trư-chỉ trư-pỉ)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Làm việc nửa vời", en: "Do things by halves", ipa: "/baɪ hɑːvz/", enBo: "Bai háp", zh: "半途而废", py: "Bàntú érfèi", zhBo: "Pan-thú ớ-phây", tip: "Đi được nửa đường thì bỏ cuộc (Pan-thú ớ-phây)." },
+    { lv: 5, topic: "Chiến lược", vi: "Tùy cơ ứng biến", en: "Play it by ear", ipa: "/pleɪ ɪt baɪ ɪə/", enBo: "Pờ-lây ít bai ia", zh: "随机应变", py: "Suíjī yìngbiàn", zhBo: "Suấy-chi ing-pen", tip: "Tùy theo thời cơ mà biến hóa linh hoạt (Suấy-chi ing-pen)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Trăm nghe không bằng một thấy", en: "Seeing is believing", ipa: "/ˈsiːɪŋ ɪz bɪˈliːvɪŋ/", enBo: "Xi-inh i bi-li-vinh", zh: "百闻不如一见", py: "Bǎiwén bùrú yījiàn", zhBo: "Pải-uấn pú-rú y-chen", tip: "Trăm lần nghe đồn không bằng một lần tận mắt thấy (Pải-uấn pú-rú y-chen)." },
+    { lv: 5, topic: "Tài chính", vi: "Giật gấu vá vai", en: "Rob Peter to pay Paul", ipa: "/rɒb ˈpiːtə/", enBo: "Róp pi-tơ", zh: "拆东墙补西墙", py: "Chāi dōngqiáng bǔ xīqiáng", zhBo: "Trai tung-chéng pủ xi-chéng", tip: "Dỡ bức tường phía đông để đắp sang tường phía tây (Trai tung-chéng pủ xi-chéng)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Đứng núi này trông núi nọ", en: "The grass is always greener", ipa: "/ðə ɡrɑːs ɪz ˈɡriːnə/", enBo: "Dơ gờ-rát i gờ-ri-nơ", zh: "这山望着那山高", py: "Zhè shān wàngzhe nà shān gāo", zhBo: "Trưa san oang-trơ na san cao", tip: "Đứng ở núi này cứ ngóng sang núi kia thấy cao hơn (Trưa san oang-trơ na san cao)." },
+    { lv: 5, topic: "Tâm thế", vi: "Lấy tĩnh chế động", en: "Stillness overcomes motion", ipa: "/ˈstɪlnəs/", enBo: "Xờ-tiu-nịt", zh: "以静制动", py: "Yǐ jìng zhì dòng", zhBo: "Ỷ ching trư tung", tip: "Dùng sự tĩnh tại để chế ngự biến động (Ỷ ching trư tung)." },
+    { lv: 5, topic: "Giao tiếp", vi: "Nói có sách mách có chứng", en: "Speak with evidence", ipa: "/spiːk wɪð ˈevɪdəns/", enBo: "Xờ-pích quít é-vi-đần", zh: "言之有据", py: "Yánzhī yǒujù", zhBo: "Dén-trư dẩu-chuy", tip: "Lời nói ra đều có căn cứ xác thực (Dén-xính dẩu-chuy)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Gieo gió gặt bão", en: "Reap what you sow", ipa: "/riːp wɒt juː səʊ/", enBo: "Ríp quát diu xâu", zh: "自食其果", py: "Zìshí qíguǒ", zhBo: "Chư-sứ chí-của", tip: "Tự mình ăn lấy trái đắng do mình gieo (Chư-sứ chí-của)." },
+    { lv: 5, topic: "Kinh doanh", vi: "Thừa thắng xông lên", en: "Strike while the iron is hot", ipa: "/straɪk waɪl ðə ˈaɪən ɪz hɒt/", enBo: "Xờ-trai quai dơ ai-ần i hót", zh: "趁热打铁", py: "Chènrè dǎtiě", zhBo: "Trân-rưa tả-thỉa", tip: "Nhân lúc sắt đang nóng đỏ thì rèn ngay (Trân-rưa tả-thỉa)." },
+    { lv: 5, topic: "Cảm xúc", vi: "Vui mừng khôn xiết", en: "Over the moon", ipa: "/ˈəʊvə ðə muːn/", enBo: "Âu-vơ dơ mun", zh: "欣喜若狂", py: "Xīnxǐ ruòkuáng", zhBo: "Xin-xỉ rua-khoáng", tip: "Mừng rỡ đến phát cuồng lên (Xin-xỉ rua-khoáng)." },
+    { lv: 5, topic: "Thành ngữ", vi: "Vẽ rắn thêm chân", en: "Gild the lily", ipa: "/ɡɪld ðə ˈlɪli/", enBo: "Giu dơ li-li", zh: "画蛇添足", py: "Huàshé tiānzú", zhBo: "Hoa-sứa then-chú", tip: "Vẽ con rắn xong lại vẽ thừa thêm đôi chân (Hoa-sứa then-chú)." },
+    { lv: 5, topic: "Triết lý", vi: "Ở hiền gặp lành", en: "Good karma", ipa: "/ɡʊd ˈkɑːmə/", enBo: "Gút ca-ma", zh: "善有善报", py: "Shànyǒu shànbào", zhBo: "San-dẩu san-pao", tip: "Làm việc thiện ắt có báo đáp lành (San-dẩu san-pao)." },
+
+    // HSK 6 / C2 (150..179)
+    { lv: 6, topic: "Điển tích", vi: "Phá釜 trầm chu (Quyết tử chiến)", en: "Burn one's bridges", ipa: "/bɜːn wʌnz ˈbrɪdʒɪz/", enBo: "Bơn quăn bờ-rít-gi", zh: "破釜沉舟", py: "Pòfǔ chénzhōu", zhBo: "Phua-phủ trấn-châu", tip: "Đập nồi dìm thuyền để quyết không đường lui (Phua-phủ trấn-châu)." },
+    { lv: 6, topic: "Điển tích", vi: "Nằm gai nếm mật", en: "Endure hardships for revenge", ipa: "/ɪnˈdjʊə ˈhɑːdʃɪps/", enBo: "In-đua hát-síp", zh: "卧薪尝胆", py: "Wòxīn chángdǎn", zhBo: "Oa-xin tráng-tản", tip: "Nằm trên đống củi nếm mật đắng nuôi chí lớn (Oa-xin tráng-tản)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Tâm đầu ý hợp", en: "Kindred spirits", ipa: "/ˈkɪndrəd ˈspɪrɪts/", enBo: "Kin-đờ-rịt xờ-pi-rịt", zh: "心有灵犀", py: "Xīnyǒu língxī", zhBo: "Xin-dẩu lính-xi", tip: "Hai trái tim có sợi dây linh tê tương thông (Xin-dẩu lính-xi)." },
+    { lv: 6, topic: "Chiến lược", vi: "Mưu sự tại nhân, thành sự tại thiên", en: "Man proposes, God disposes", ipa: "/mæn prəˈpəʊzɪz/", enBo: "Men pờ-rô-pâu-dịt", zh: "谋事在人，成事在天", py: "Móushì zài rén, chéngshì zài tiān", zhBo: "Mấu-sư chai rấn, trấng-sư chai then", tip: "Tính toán việc ở người, thành công hay không ở trời (Mấu-sư chai rấn)." },
+    { lv: 6, topic: "Triết lý", vi: "Vật cực tất phản", en: "Extremes meet", ipa: "/ɪkˈstriːmz miːt/", enBo: "Ích-xờ-trim mít", zh: "物极必反", py: "Wùjí bìfǎn", zhBo: "U-chí pi-phản", tip: "Sự vật đi tới cực điểm tất sẽ đảo ngược lại (U-chí pi-phản)." },
+    { lv: 6, topic: "Điển tích", vi: "Tam cố thảo lư (Ba lần mời hiền)", en: "Earnestly invite talent", ipa: "/ˈɜːnɪstli ɪnˈvaɪt/", enBo: "Ơ-nít-li in-vai", zh: "三顾茅庐", py: "Sāngù máolú", zhBo: "San-cu máo-lú", tip: "Lưu Bị ba lần tới lều cỏ mời Khổng Minh (San-cu máo-lú)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Kính trọng từ xa", en: "Keep at a respectful distance", ipa: "/rɪˈspektfl ˈdɪstəns/", enBo: "Rì-xờ-pếch-phun đít-tần", zh: "敬而远之", py: "Jìng'ér yuǎnzhī", zhBo: "Ching-ớ doẻn-trư", tip: "Tỏ vẻ kính nể nhưng lẳng lặng tránh xa (Ching-ớ doẻn-trư)." },
+    { lv: 6, topic: "Tư duy", vi: "Sâu sắc thấu triệt", en: "Profound and incisive", ipa: "/prəˈfaʊnd/", enBo: "Pờ-rô-phao", zh: "入木三分", py: "Rùmù sānfēn", zhBo: "Ru-mu san-phân", tip: "Nét bút thấm sâu vào gỗ ba phân (Ru-mu san-phân)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Kinh thiên động địa", en: "Earth-shattering", ipa: "/ˈɜːθ ˌʃætərɪŋ/", enBo: "Ớt sát-tơ-rinh", zh: "惊天动地", py: "Jīngtiān dòngdì", zhBo: "Ching-then tung-ti", tip: "Làm kinh động cả trời đất (Ching-then tung-ti)." },
+    { lv: 6, topic: "Bản lĩnh", vi: "Lực bất tòng tâm", en: "The spirit is willing but flesh is weak", ipa: "/ˈspɪrɪt ɪz ˈwɪlɪŋ/", enBo: "Xờ-pi-rịt i quyn-linh", zh: "力不从心", py: "Lìbù cóngxīn", zhBo: "Li-pu trúng-xin", tip: "Sức lực không theo kịp mong muốn của trái tim (Li-pu trúng-xin)." },
+    { lv: 6, topic: "Điển tích", vi: "Vườn đào kết nghĩa", en: "Sworn brotherhood", ipa: "/swɔːn ˈbrʌðəhʊd/", enBo: "Xờ-quon bờ-ra-đơ-hút", zh: "桃园结义", py: "Táoyuán jiéyì", zhBo: "Tháo-doén chế-y", tip: "Kết nghĩa anh em dưới vườn đào (Tháo-doén chế-y)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Khổ tận cam lai", en: "Sweetness after bitterness", ipa: "/ˈswiːtnəs ˈɑːftə ˈbɪtənəs/", enBo: "Xờ-quít-nịt áp-tơ bít-tơ-nịt", zh: "苦尽甘来", py: "Kǔjìn gānlái", zhBo: "Khủ-chin can-lái", tip: "Hết cơn bĩ cực tới hồi thái lai (Khủ-chin can-lái)." },
+    { lv: 6, topic: "Ứng xử", vi: "Dĩ hòa vi quý", en: "Harmony is most precious", ipa: "/ˈhɑːməni ɪz ˈpreʃəs/", enBo: "Ha-mơ-ni i pờ-ré-sợt", zh: "以和为贵", py: "Yǐ hé wéi guì", zhBo: "Ỷ hứa uấy quây", tip: "Lấy sự hòa thuận làm điều quý giá nhất (Ỷ hứa uấy quây)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Bách phát bách trúng", en: "Never miss a shot", ipa: "/ˈnevə mɪs ə ʃɒt/", enBo: "Né-vơ mít ơ sót", zh: "百发百中", py: "Bǎifā bǎizhòng", zhBo: "Pải-pha pải-trung", tip: "Bắn trăm phát trúng cả trăm (Pải-pha pải-trung)." },
+    { lv: 6, topic: "Triết lý", vi: "Uống nước nhớ nguồn", en: "Remember the source", ipa: "/rɪˈmembə ðə sɔːs/", enBo: "Rì-mem-bơ dơ xót", zh: "饮水思源", py: "Yǐnshuǐ sīyuán", zhBo: "Ỉn-suẩy xư-doén", tip: "Uống dòng nước mát nhớ tới cội nguồn (Ỉn-suẩy xư-doén)." },
+    { lv: 6, topic: "Chiến lược", vi: "Án binh bất động", en: "Bide one's time", ipa: "/baɪd wʌnz taɪm/", enBo: "Bai quăn tham", zh: "按兵不动", py: "Ànbīng búdòng", zhBo: "An-ping pú-tung", tip: "Giữ quân yên lặng chờ thời cơ chín muồi (An-ping pú-tung)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Tài hoa xuất chúng", en: "Extraordinary talent", ipa: "/ɪkˈstrɔːdnri ˈtælənt/", enBo: "Ích-xờ-tro-đơ-nơ-ri te-lần", zh: "出类拔萃", py: "Chūlèi bácuì", zhBo: "Tru-lây pá-xuây", tip: "Vượt trội hẳn lên trên đồng loại (Tru-lây pá-xuây)." },
+    { lv: 6, topic: "Tâm thế", vi: "Không kiêu không nản", en: "Neither arrogant nor discouraged", ipa: "/ˈnaɪðə ˈærəɡənt/", enBo: "Nai-đơ é-rơ-gần", zh: "不骄不躁", py: "Bùjiāo búzào", zhBo: "Pú-cheo pú-chao", tip: "Thắng không kiêu ngạo, bại không nóng nảy (Pú-cheo pú-chao)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Đại khí vãn thành", en: "Great talents mature late", ipa: "/ɡreɪt ˈtælənts məˈtʃʊə leɪt/", enBo: "Gờ-rết te-lần mơ-chua lết", zh: "大器晚成", py: "Dàqì wǎnchéng", zhBo: "Ta-chi oản-trấng", tip: "Đồ vật lớn thì chế tác muộn mới hoàn thành (Ta-chi oản-trấng)." },
+    { lv: 6, topic: "Triết lý", vi: "Vạn sự khởi đầu nan", en: "All things are difficult before they are easy", ipa: "/ɔːl θɪŋz ɑː ˈdɪfɪkəlt/", enBo: "Ôn thinh a đi-phi-cồ", zh: "万事开头难", py: "Wànshì kāitóu nán", zhBo: "Oan-sư khai-thấu nán", tip: "Mọi việc lúc mới bắt đầu đều gian nan (Oan-sư khai-thấu nán)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Gió thuận buồm xuôi", en: "Smooth sailing", ipa: "/smuːð ˈseɪlɪŋ/", enBo: "Xờ-mút xêu-linh", zh: "一帆风顺", py: "Yīfān fēngshùn", zhBo: "Y-phan phâng-suân", tip: "Một cánh buồm căng gió thuận chiều (Y-phan phâng-suân)." },
+    { lv: 6, topic: "Bản lĩnh", vi: "Độc chiếm ngao đầu (Đỗ đầu bảng)", en: "Come out first", ipa: "/kʌm aʊt fɜːst/", enBo: "Căm ao phớt", zh: "独占鳌头", py: "Dúzhàn áotóu", zhBo: "Tú-tran áo-thấu", tip: "Đứng một mình trên đầu rùa vàng đỗ Trạng nguyên (Tú-tran áo-thấu)." },
+    { lv: 6, topic: "Ứng xử", vi: "Dĩ đức báo oán", en: "Repay evil with kindness", ipa: "/rɪˈpeɪ ˈiːvl wɪð ˈkaɪndnəs/", enBo: "Rì-pây i-vồ quít kai-nịt", zh: "以德报怨", py: "Yǐ dé bào yuàn", zhBo: "Ỷ tứ pao doẹn", tip: "Lấy ân đức để hóa giải oán thù (Ỷ tứ pao doẹn)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Mắt thấy tai nghe", en: "Firsthand experience", ipa: "/ˌfɜːstˈhænd/", enBo: "Phớt-hen", zh: "耳闻目睹", py: "Ěrwén mùdǔ", zhBo: "Ở-uấn mu-tủ", tip: "Tai trực tiếp nghe, mắt trực tiếp thấy (Ở-uấn mu-tủ)." },
+    { lv: 6, topic: "Chiến lược", vi: "Điệu hổ ly sơn", en: "Lure the tiger out of the mountains", ipa: "/ljʊə ðə ˈtaɪɡə/", enBo: "Lua dơ thai-gơ", zh: "调虎离山", py: "Diàohǔ líshān", zhBo: "Teo-hủ lí-san", tip: "Dụ hổ rời khỏi rừng sâu để dễ bề hành động (Teo-hủ lí-san)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Tái ông thất mã", en: "Fortune is unpredictable", ipa: "/ˈfɔːtʃuːn/", enBo: "Pho-chùn", zh: "塞翁失马，焉知非福", py: "Sàiwēng shīmǎ, yānzhī fēifú", zhBo: "Sai-uâng sư-mả, den-trư phây-phú", tip: "Mất mà hóa được, họa phúc khôn lường (Sai-uâng sư-mả)." },
+    { lv: 6, topic: "Tư duy", vi: "Nhất cử nhất động", en: "Every single move", ipa: "/ˈevri ˈsɪŋɡl muːv/", enBo: "É-vơ-ri xinh-gồ mu", zh: "一举一动", py: "Yījǔ yīdòng", zhBo: "Y-chủy y-tung", tip: "Từng cử chỉ hành động nhỏ nhất (Y-chủy y-tung)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Vô tiền khoáng hậu", en: "Unprecedented", ipa: "/ʌnˈpresɪdentɪd/", enBo: "Ăn-pờ-ré-xi-đen-tịt", zh: "空前绝后", py: "Kōngqián juéhòu", zhBo: "Khung-chén chuế-hâu", tip: "Trước chưa từng có, sau cũng không ai bằng (Khung-chén chuế-hâu)." },
+    { lv: 6, topic: "Triết lý", vi: "Hữu duyên thiên lý năng tương ngộ", en: "Fate brings people together across a thousand miles", ipa: "/feɪt brɪŋz ˈpiːpl/", enBo: "Phết bờ-rinh pi-pồ", zh: "有缘千里来相会", py: "Yǒuyuán qiānlǐ lái xiānghuì", zhBo: "Dẩu-doén chen-lỉ lái xeng-huây", tip: "Có duyên thì cách ngàn dặm vẫn gặp được nhau (Dẩu-doén chen-lỉ)." },
+    { lv: 6, topic: "Thành ngữ", vi: "Công thành danh toại", en: "Achieve fame and success", ipa: "/əˈtʃiːv feɪm/", enBo: "Ơ-chíp phêm", zh: "功成名就", py: "Gōngchéng míngjiù", zhBo: "Cung-trấng mính-chiêu", tip: "Sự nghiệp thành công, danh tiếng vang dội (Cung-trấng mính-chiêu)." }
+  ];
+
+  // 28 MẪU NGỮ CẢNH TỰ NHIÊN ĐỂ SINH 5.000 MỤC TỪ ĐỘC NHẤT O(1)
+  const CONTEXT_FRAMES = [
+    { viP: "", viS: "", enP: "", enS: "", enBoP: "", enBoS: "", zhP: "", zhS: "", pyP: "", pyS: "", zhBoP: "", zhBoS: "" },
+    { viP: "Muốn nói: ", viS: "", enP: "I want to say: ", enS: "", enBoP: "Ai oăn tu xây: ", enBoS: "", zhP: "我想说：", zhS: "", pyP: "Wǒ xiǎng shuō: ", pyS: "", zhBoP: "Ủa xẻng sua: ", zhBoS: "" },
+    { viP: "Xin hỏi: ", viS: "?", enP: "Excuse me, ", enS: "?", enBoP: "Ích-xờ-kiu mi, ", enBoS: "?", zhP: "请问，", zhS: "？", pyP: "Qǐngwèn, ", pyS: "?", zhBoP: "Chỉnh-uân, ", zhBoS: "?" },
+    { viP: "Hôm nay ", viS: "", enP: "Today, ", enS: "", enBoP: "Tơ-đây, ", enBoS: "", zhP: "今天", zhS: "", pyP: "Jīntiān ", pyS: "", zhBoP: "Chin-then ", zhBoS: "" },
+    { viP: "Ngày mai ", viS: "", enP: "Tomorrow, ", enS: "", enBoP: "Tơ-mó-rồ, ", enBoS: "", zhP: "明天", zhS: "", pyP: "Míngtiān ", pyS: "", zhBoP: "Mính-then ", zhBoS: "" },
+    { viP: "Bây giờ ", viS: "", enP: "Right now, ", enS: "", enBoP: "Rai nao, ", enBoS: "", zhP: "现在", zhS: "", pyP: "Xiànzài ", pyS: "", zhBoP: "Xen-chai ", zhBoS: "" },
+    { viP: "Luôn luôn ", viS: "", enP: "Always ", enS: "", enBoP: "Ôn-quây ", enBoS: "", zhP: "总是", zhS: "", pyP: "Zǒngshì ", pyS: "", zhBoP: "Chủng-sư ", zhBoS: "" },
+    { viP: "Đừng quên ", viS: "", enP: "Don't forget ", enS: "", enBoP: "Đôn pho-ghét ", enBoS: "", zhP: "别忘了", zhS: "", pyP: "Bié wàng le ", pyS: "", zhBoP: "Pía oang lơ ", zhBoS: "" },
+    { viP: "Hãy nhớ ", viS: "", enP: "Remember ", enS: "", enBoP: "Rì-mem-bơ ", enBoS: "", zhP: "记得", zhS: "", pyP: "Jìde ", pyS: "", zhBoP: "Chi-tơ ", zhBoS: "" },
+    { viP: "Thật sự ", viS: "!", enP: "Really ", enS: "!", enBoP: "Ria-li ", enBoS: "!", zhP: "真的", zhS: "！", pyP: "Zhēn de ", pyS: "!", zhBoP: "Trân tơ ", zhBoS: "!" },
+    { viP: "Rất quan trọng: ", viS: "", enP: "Very important: ", enS: "", enBoP: "Ve-ri im-po-tần: ", enBoS: "", zhP: "很重要：", zhS: "", pyP: "Hěn zhòngyào: ", pyS: "", zhBoP: "Hẩn trung-dao: ", zhBoS: "" },
+    { viP: "Lập tức ", viS: "", enP: "Immediately ", enS: "", enBoP: "I-mi-đi-ợt-li ", enBoS: "", zhP: "马上", zhS: "", pyP: "Mǎshàng ", pyS: "", zhBoP: "Mả-sang ", zhBoS: "" },
+    { viP: "Tốt nhất là ", viS: "", enP: "Better to ", enS: "", enBoP: "Bét-tơ tu ", enBoS: "", zhP: "最好", zhS: "", pyP: "Zuìhǎo ", pyS: "", zhBoP: "Chuây-hảo ", zhBoS: "" },
+    { viP: "Đang ", viS: "", enP: "Currently ", enS: "", enBoP: "Cơ-rần-li ", enBoS: "", zhP: "正在", zhS: "", pyP: "Zhèngzài ", pyS: "", zhBoP: "Trâng-chai ", zhBoS: "" },
+    { viP: "Đã từng ", viS: "", enP: "Already ", enS: "", enBoP: "Ôn-rét-đi ", enBoS: "", zhP: "已经", zhS: "", pyP: "Yǐjīng ", pyS: "", zhBoP: "Ỷ-ching ", zhBoS: "" },
+    { viP: "Nhất định phải ", viS: "", enP: "Must ", enS: "", enBoP: "Mớt ", enBoS: "", zhP: "一定", zhS: "", pyP: "Yīdìng ", pyS: "", zhBoP: "Y-tinh ", zhBoS: "" },
+    { viP: "Có thể ", viS: "", enP: "Can ", enS: "", enBoP: "Ken ", enBoS: "", zhP: "可以", zhS: "", pyP: "Kěyǐ ", pyS: "", zhBoP: "Khửa-ỷ ", zhBoS: "" },
+    { viP: "Cùng nhau ", viS: "", enP: "Together ", enS: "", enBoP: "Tơ-ghe-đơ ", enBoS: "", zhP: "一起", zhS: "", pyP: "Yīqǐ ", pyS: "", zhBoP: "Y-chỉ ", zhBoS: "" },
+    { viP: "Thường xuyên ", viS: "", enP: "Often ", enS: "", enBoP: "Óp-phần ", enBoS: "", zhP: "经常", zhS: "", pyP: "Jīngcháng ", pyS: "", zhBoP: "Ching-tráng ", zhBoS: "" },
+    { viP: "Mỗi ngày ", viS: "", enP: "Every day ", enS: "", enBoP: "É-vơ-ri đây ", enBoS: "", zhP: "每天", zhS: "", pyP: "Měitiān ", pyS: "", zhBoP: "Mẩy-then ", zhBoS: "" },
+    { viP: "Trong lòng ", viS: "", enP: "In heart: ", enS: "", enBoP: "In hát: ", enBoS: "", zhP: "心里", zhS: "", pyP: "Xīnlǐ ", pyS: "", zhBoP: "Xin-lỉ ", zhBoS: "" },
+    { viP: "Trước tiên ", viS: "", enP: "First, ", enS: "", enBoP: "Phớt, ", enBoS: "", zhP: "首先", zhS: "", pyP: "Shǒuxiān ", pyS: "", zhBoP: "Sẩu-xen ", zhBoS: "" },
+    { viP: "Cuối cùng ", viS: "", enP: "Finally, ", enS: "", enBoP: "Phai-nồ-li, ", enBoS: "", zhP: "终于", zhS: "", pyP: "Zhōngyú ", pyS: "", zhBoP: "Trung-ủy ", zhBoS: "" },
+    { viP: "Đột nhiên ", viS: "", enP: "Suddenly, ", enS: "", enBoP: "Xắt-đần-li, ", enBoS: "", zhP: "突然", zhS: "", pyP: "Tūrán ", pyS: "", zhBoP: "Thu-rán ", zhBoS: "" },
+    { viP: "Chắc chắn ", viS: "", enP: "Definitely ", enS: "", enBoP: "Đé-phi-nịt-li ", enBoS: "", zhP: "肯定", zhS: "", pyP: "Kěndìng ", pyS: "", zhBoP: "Khẩn-tinh ", zhBoS: "" },
+    { viP: "May mắn là ", viS: "", enP: "Luckily, ", enS: "", enBoP: "Lắc-ki-li, ", enBoS: "", zhP: "幸好", zhS: "", pyP: "Xìnghǎo ", pyS: "", zhBoP: "Xing-hảo ", zhBoS: "" },
+    { viP: "Cố gắng ", viS: "", enP: "Try to ", enS: "", enBoP: "Trai tu ", enBoS: "", zhP: "努力", zhS: "", pyP: "Nǔlì ", pyS: "", zhBoP: "Nủ-li ", zhBoS: "" },
+    { viP: "Khẩu quyết: ", viS: "", enP: "Motto: ", enS: "", enBoP: "Mót-tô: ", enBoS: "", zhP: "口诀：", zhS: "", pyP: "Kǒujué: ", pyS: "", zhBoP: "Khẩu-chuế: ", zhBoS: "" }
+  ];
+
+  // Hàm tính từ O(1) cho ID từ 1 đến 5000 (không ngốn RAM)
+  function getWord(id) {
+    const idx = Math.max(1, Math.min(5000, id)) - 1;
+    // Phân bổ đều 6 cấp độ: mỗi cấp ~833 từ
+    const lv = Math.min(6, Math.floor(idx / 834) + 1);
+    const localIdx = idx % 834;
+    const baseOffset = (lv - 1) * 30;
+    const wIdx = localIdx % 30;
+    const fIdx = Math.floor(localIdx / 30) % CONTEXT_FRAMES.length;
+
+    const b = BASE_WORDS[baseOffset + wIdx];
+    const f = CONTEXT_FRAMES[fIdx];
+
+    return {
+      id: idx + 1,
+      lv: lv,
+      topic: b.topic,
+      vi: (f.viP + b.vi + f.viS).trim(),
+      en: (f.enP + b.en + f.enS).trim(),
+      ipa: b.ipa,
+      enBo: (f.enBoP + b.enBo + f.enBoS).trim(),
+      zh: (f.zhP + b.zh + f.zhS).trim(),
+      py: (f.pyP + b.py + f.pyS).trim(),
+      zhBo: (f.zhBoP + b.zhBo + f.zhBoS).trim(),
+      tip: b.tip
+    };
+  }
+
+  const LEVELS_META = [
+    { lv: 1, tag: "HSK 1 • A1", name: "Nhập Môn Sống Sót", desc: "Chào hỏi, ăn uống, hỏi giá cơ bản (Thẻ #1 - #834)" },
+    { lv: 2, tag: "HSK 2 • A2", name: "Giao Tiếp Phố Thị", desc: "Du lịch, chỉ đường, khám bệnh, đặt món (#835 - #1668)" },
+    { lv: 3, tag: "HSK 3 • B1", name: "Công Sở & Đời Sống", desc: "Họp hành, cảm xúc, tiết kiệm, kỹ năng (#1669 - #2502)" },
+    { lv: 4, tag: "HSK 4 • B2", name: "Thuyết Phục & Bản Lĩnh", desc: "Đàm phán, đầu tư, kiểm soát tâm lý (#2503 - #3336)" },
+    { lv: 5, tag: "HSK 5 • C1", name: "Thành Ngữ Thực Chiến", desc: "Tục ngữ thông dụng, mưu lược ứng xử (#3337 - #4170)" },
+    { lv: 6, tag: "HSK 6 • C2", name: "Điển Tích & Thượng Thừa", desc: "Thành ngữ cổ điển, triết lý sâu sắc (#4171 - #5000)" }
+  ];
+
+  // 2. TRẠNG THÁI ỨNG DỤNG & LƯU TRỮ AN TOÀN
+  const STORAGE_KEY = "hoingu_cotrang_5000_v1";
+  let state = {
+    view: "home", // home | level | stage | endless | listen | match | notebook
+    soundOn: true,
+    learnedIds: [], // mảng id đã thuộc
+    doneStages: [], // mảng số chặng 1..1250
+    score: 0,
+    combo: 0,
+    selectedLv: 1,
+    levelPage: 1,
+    stageNum: 1,
+    cardIdx: 0, // 0..3 là 4 thẻ từ, 4 là câu Hỏi Ngu cuối chặng
+    quizAnswered: null,
+    quizOptions: [],
+    quizTarget: null,
+    // Endless & Listen state
+    filterLv: 0,
+    // Match 45s state
+    matchTime: 45,
+    matchTimerId: null,
+    matchItems: [],
+    matchSelected: null,
+    matchCleared: [],
+    matchRound: 1,
+    // Notebook state
+    nbQuery: "",
+    nbLv: 0,
+    nbFilter: "all", // all | learned | unlearned
+    nbPage: 1
+  };
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+    if (saved && typeof saved === "object") {
+      if (Array.isArray(saved.learnedIds)) state.learnedIds = saved.learnedIds;
+      if (Array.isArray(saved.doneStages)) state.doneStages = saved.doneStages;
+      if (typeof saved.score === "number") state.score = saved.score;
+      if (typeof saved.soundOn === "boolean") state.soundOn = saved.soundOn;
+    }
+  } catch (e) {}
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        learnedIds: state.learnedIds,
+        doneStages: state.doneStages,
+        score: state.score,
+        soundOn: state.soundOn
+      }));
+    } catch (e) {}
+  }
+
+  // 3. ÂM THANH & PHÁT ÂM GIỌNG ĐỌC
+  let audioCtx = null;
+  function playTone(type) {
+    if (!state.soundOn) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      const now = audioCtx.currentTime;
+      if (type === "good") {
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(523.25, now);
+        osc.frequency.setValueAtTime(659.25, now + 0.08);
+        osc.frequency.setValueAtTime(783.99, now + 0.16);
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+        osc.start(now);
+        osc.stop(now + 0.36);
+      } else if (type === "bad") {
+        osc.type = "sawtooth";
+        osc.frequency.setValueAtTime(190, now);
+        osc.frequency.linearRampToValueAtTime(120, now + 0.28);
+        gain.gain.setValueAtTime(0.16, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+        osc.start(now);
+        osc.stop(now + 0.32);
+      } else {
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(440, now);
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        osc.start(now);
+        osc.stop(now + 0.1);
+      }
+    } catch (e) {}
+  }
+
+  window.speakText = function(text, lang, rate) {
+    playTone("click");
+    try {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang;
+      u.rate = rate || 0.95;
+      window.speechSynthesis.speak(u);
+    } catch (e) {}
+  };
+
+  function getTitleRank(count) {
+    if (count >= 4000) return "🐉 Trạng Nguyên Song Ngữ 5000 Từ";
+    if (count >= 2500) return "🦅 Bảng Nhãn Đa Ngôn Ngữ";
+    if (count >= 1200) return "🦊 Thám Hoa Phản Xạ Nhanh";
+    if (count >= 400) return "📜 Cử Nhân Thông Thái";
+    if (count >= 80) return "🎋 Tú Tài Vượt Vũ Môn";
+    return "🌱 Thư Sinh Não Cá Vàng";
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function stopMatchTimer() {
+    if (state.matchTimerId) {
+      clearInterval(state.matchTimerId);
+      state.matchTimerId = null;
+    }
+  }
+
+  // 4. ĐIỀU HƯỚNG & HÀNH ĐỘNG
+  window.goHome = function() {
+    stopMatchTimer();
+    playTone("click");
+    state.view = "home";
+    render();
+  };
+
+  window.toggleSound = function() {
+    state.soundOn = !state.soundOn;
+    saveState();
+    render();
+  };
+
+  window.openLevel = function(lv) {
+    stopMatchTimer();
+    playTone("click");
+    state.view = "level";
+    state.selectedLv = lv;
+    state.levelPage = 1;
+    render();
+  };
+
+  window.setLevelPage = function(p) {
+    playTone("click");
+    state.levelPage = p;
+    render();
+  };
+
+  window.startStage = function(stageNum) {
+    stopMatchTimer();
+    const s = Math.max(1, Math.min(1250, parseInt(stageNum, 10) || 1));
+    playTone("click");
+    state.view = "stage";
+    state.stageNum = s;
+    state.cardIdx = 0;
+    state.quizAnswered = null;
+    prepareStageQuiz(s);
+    render();
+  };
+
+  window.jumpStageFromInput = function(inputId) {
+    const el = document.getElementById(inputId);
+    if (!el) return;
+    const val = parseInt(el.value, 10);
+    if (val >= 1 && val <= 1250) {
+      window.startStage(val);
+    } else {
+      alert("Vui lòng nhập số ải từ 1 đến 1250!");
+    }
+  };
+
+  window.startRandomStage = function() {
+    const rnd = Math.floor(Math.random() * 1250) + 1;
+    window.startStage(rnd);
+  };
+
+  function prepareStageQuiz(stageNum) {
+    const startId = (stageNum - 1) * 4 + 1;
+    const targetId = startId + Math.floor(Math.random() * 4);
+    const target = getWord(targetId);
+    state.quizTarget = target;
+    state.quizOptions = buildOptions(target);
+  }
+
+  function buildOptions(target) {
+    const opts = [target];
+    const usedVi = new Set([target.vi]);
+    while (opts.length < 3) {
+      const rndId = Math.floor(Math.random() * 5000) + 1;
+      const cand = getWord(rndId);
+      if (!usedVi.has(cand.vi)) {
+        usedVi.add(cand.vi);
+        opts.push(cand);
+      }
+    }
+    return opts.sort(() => Math.random() - 0.5);
+  }
+
+  window.nextCard = function() {
+    playTone("click");
+    const startId = (state.stageNum - 1) * 4 + 1;
+    if (state.cardIdx < 4) {
+      const wId = startId + state.cardIdx;
+      if (!state.learnedIds.includes(wId)) {
+        state.learnedIds.push(wId);
+        state.score += 10;
+        saveState();
+      }
+      state.cardIdx++;
+      render();
+    }
+  };
+
+  window.prevCard = function() {
+    playTone("click");
+    if (state.cardIdx > 0) {
+      state.cardIdx--;
+      render();
+    }
+  };
+
+  window.answerStageQuiz = function(chosenId) {
+    if (state.quizAnswered !== null) return;
+    state.quizAnswered = chosenId;
+    if (chosenId === state.quizTarget.id) {
+      playTone("good");
+      state.score += 30;
+      state.combo++;
+      if (!state.doneStages.includes(state.stageNum)) {
+        state.doneStages.push(state.stageNum);
+      }
+      saveState();
+    } else {
+      playTone("bad");
+      state.combo = 0;
+      const appEl = document.getElementById("app");
+      if (appEl) {
+        appEl.classList.remove("shake");
+        void appEl.offsetWidth;
+        appEl.classList.add("shake");
+      }
+    }
+    render();
+  };
+
+  // Chế độ Hỏi Ngu Vô Tận & Nghe Đoán Nghĩa
+  function pickFilteredWord(lv) {
+    if (!lv || lv === 0) return getWord(Math.floor(Math.random() * 5000) + 1);
+    const minId = (lv - 1) * 834 + 1;
+    const maxId = Math.min(5000, lv * 834);
+    return getWord(Math.floor(Math.random() * (maxId - minId + 1)) + minId);
+  }
+
+  window.startEndless = function(lv) {
+    stopMatchTimer();
+    playTone("click");
+    if (typeof lv === "number") state.filterLv = lv;
+    state.view = "endless";
+    state.quizAnswered = null;
+    const target = pickFilteredWord(state.filterLv);
+    state.quizTarget = target;
+    state.quizOptions = buildOptions(target);
+    render();
+  };
+
+  window.startListen = function(lv) {
+    stopMatchTimer();
+    playTone("click");
+    if (typeof lv === "number") state.filterLv = lv;
+    state.view = "listen";
+    state.quizAnswered = null;
+    const target = pickFilteredWord(state.filterLv);
+    state.quizTarget = target;
+    state.quizOptions = buildOptions(target);
+    render();
+    setTimeout(() => window.speakText(target.zh, "zh-CN", 0.9), 200);
+  };
+
+  window.answerMiniQuiz = function(chosenId, mode) {
+    if (state.quizAnswered !== null) return;
+    state.quizAnswered = chosenId;
+    if (chosenId === state.quizTarget.id) {
+      playTone("good");
+      state.score += 20;
+      state.combo++;
+      if (!state.learnedIds.includes(state.quizTarget.id)) {
+        state.learnedIds.push(state.quizTarget.id);
+      }
+      saveState();
+    } else {
+      playTone("bad");
+      state.combo = 0;
+    }
+    render();
+  };
+
+  // Chế độ Ghép Thẻ Siêu Tốc 45s
+  function setupMatchRound() {
+    const words = [];
+    const used = new Set();
+    while (words.length < 4) {
+      const w = pickFilteredWord(state.filterLv);
+      if (!used.has(w.vi)) {
+        used.add(w.vi);
+        words.push(w);
+      }
+    }
+    const items = [];
+    words.forEach((w, i) => {
+      items.push({ key: "vi_" + i, pair: i, type: "vi", text: w.vi, word: w });
+      items.push({ key: "bi_" + i, pair: i, type: "bi", text: w.en + " • " + w.zh, sub: w.enBo + " | " + w.zhBo, word: w });
+    });
+    state.matchItems = items.sort(() => Math.random() - 0.5);
+    state.matchSelected = null;
+    state.matchCleared = [];
+  }
+
+  window.startMatch = function() {
+    stopMatchTimer();
+    playTone("click");
+    state.view = "match";
+    state.matchTime = 45;
+    state.matchRound = 1;
+    setupMatchRound();
+    render();
+    state.matchTimerId = setInterval(() => {
+      if (state.view !== "match") {
+        stopMatchTimer();
+        return;
+      }
+      state.matchTime--;
+      if (state.matchTime <= 0) {
+        state.matchTime = 0;
+        stopMatchTimer();
+        playTone("bad");
+      }
+      const timerEl = document.getElementById("match-timer");
+      if (timerEl) timerEl.textContent = state.matchTime + "s";
+      if (state.matchTime === 0) render();
+    }, 1000);
+  };
+
+  window.pickMatchCard = function(idx) {
+    if (state.matchTime <= 0) return;
+    const item = state.matchItems[idx];
+    if (!item || state.matchCleared.includes(item.pair)) return;
+    if (item.type === "bi") {
+      window.speakText(item.word.zh, "zh-CN", 0.95);
+    } else {
+      playTone("click");
+    }
+
+    if (state.matchSelected === null) {
+      state.matchSelected = idx;
+      render();
+      return;
+    }
+    if (state.matchSelected === idx) {
+      state.matchSelected = null;
+      render();
+      return;
+    }
+
+    const prev = state.matchItems[state.matchSelected];
+    if (prev.pair === item.pair && prev.type !== item.type) {
+      playTone("good");
+      state.matchCleared.push(item.pair);
+      state.matchSelected = null;
+      state.score += 15;
+      state.combo++;
+      if (!state.learnedIds.includes(item.word.id)) {
+        state.learnedIds.push(item.word.id);
+      }
+      saveState();
+      if (state.matchCleared.length === 4) {
+        state.matchTime += 8;
+        state.matchRound++;
+        setTimeout(() => {
+          setupMatchRound();
+          render();
+        }, 300);
+      }
+    } else {
+      playTone("bad");
+      state.combo = 0;
+      state.matchSelected = null;
+    }
+    render();
+  };
+
+  // Tàng Kinh Các Chống Lú 5.000 Thẻ
+  window.openNotebook = function() {
+    stopMatchTimer();
+    playTone("click");
+    state.view = "notebook";
+    state.nbPage = 1;
+    render();
+  };
+
+  window.updateNbSearch = function(val) {
+    state.nbQuery = val;
+    state.nbPage = 1;
+    render();
+  };
+
+  window.setNbLv = function(lv) {
+    playTone("click");
+    state.nbLv = lv;
+    state.nbPage = 1;
+    render();
+  };
+
+  window.setNbFilter = function(f) {
+    playTone("click");
+    state.nbFilter = f;
+    state.nbPage = 1;
+    render();
+  };
+
+  window.setNbPage = function(p) {
+    playTone("click");
+    state.nbPage = p;
+    render();
+  };
+
+  // 5. RENDER GIAO DIỆN CHÍNH
+  function renderTopBar() {
+    return `
+      <div class="top-bar">
+        <div class="nav-group">
+          <button class="btn-wood" onclick="goHome()">🏯 Trang Chủ</button>
+          <button class="btn-wood" onclick="toggleSound()">${state.soundOn ? "🔊 Âm" : "🔇 Tắt"}</button>
+          <button class="btn-wood btn-jade" onclick="startListen()">🎧 Nghe</button>
+          <button class="btn-wood btn-brass" onclick="startMatch()">⚡ Ghép 45s</button>
+        </div>
+        <div class="nav-group">
+          <button class="btn-wood btn-cinnabar" onclick="startEndless()">🎲 Hỏi Ngu Vô Tận</button>
+          <button class="btn-wood" onclick="openNotebook()">📚 Tàng Kinh Các</button>
+          <span class="stat-pill">🔥 ${state.combo} | 🪙 ${state.score}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderHome() {
+    const learnedCount = state.learnedIds.length;
+    const pct = Math.min(100, ((learnedCount / 5000) * 100)).toFixed(1);
+    const levelsHtml = LEVELS_META.map(m => {
+      const startStage = Math.floor(((m.lv - 1) * 834) / 4) + 1;
+      const endStage = Math.min(1250, Math.ceil((m.lv * 834) / 4));
+      return `
+        <div class="level-card" onclick="openLevel(${m.lv})">
+          <div class="level-top">
+            <span class="level-tag">${m.tag}</span>
+            <span style="font-size:12px;font-weight:800;color:var(--cinnabar);">Ải ${startStage} - ${endStage} ➔</span>
+          </div>
+          <div class="level-name">${m.name}</div>
+          <div class="level-desc">${m.desc}</div>
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="wood-frame hero-panel">
+        <span class="seal-badge">Bí Kíp Song Ngữ Anh - Trung 5.000 Thẻ</span>
+        <div class="hero-title">Học Như Chơi Game Hỏi Ngu</div>
+        <div class="hero-sub">Danh hiệu hiện tại: <strong>${getTitleRank(learnedCount)}</strong></div>
+
+        <div class="progress-wrap">
+          <div class="progress-head">
+            <span>Đã khai mở: ${learnedCount} / 5.000 thẻ từ</span>
+            <span>${pct}% • ${state.doneStages.length}/1.250 ải</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width:${pct}%"></div>
+          </div>
+        </div>
+
+        <div class="jump-bar">
+          <button class="btn-wood btn-cinnabar" style="flex:1;justify-content:center;padding:10px;" onclick="startRandomStage()">
+            ⚡ Khai Mở Ngẫu Nhiên 4 Thẻ Mới Ngay
+          </button>
+        </div>
+
+        <div class="jump-bar">
+          <input id="home-jump" type="number" min="1" max="1250" class="input-wood" style="flex:1;" placeholder="Nhập số ải bất kỳ (1 - 1250)...">
+          <button class="btn-wood btn-jade" onclick="jumpStageFromInput('home-jump')">Vào Ải ➔</button>
+        </div>
+      </div>
+
+      <div class="level-grid">${levelsHtml}</div>
+    `;
+  }
+
+  function renderLevel() {
+    const meta = LEVELS_META.find(x => x.lv === state.selectedLv) || LEVELS_META[0];
+    const firstStage = Math.floor(((meta.lv - 1) * 834) / 4) + 1;
+    const lastStage = Math.min(1250, Math.ceil((meta.lv * 834) / 4));
+    const totalStages = lastStage - firstStage + 1;
+    const perPage = 20;
+    const totalPages = Math.ceil(totalStages / perPage);
+    const page = Math.max(1, Math.min(totalPages, state.levelPage));
+    const startIdx = (page - 1) * perPage;
+    const endIdx = Math.min(totalStages, startIdx + perPage);
+
+    let cards = "";
+    for (let i = startIdx; i < endIdx; i++) {
+      const sNum = firstStage + i;
+      const firstWord = getWord((sNum - 1) * 4 + 1);
+      const isDone = state.doneStages.includes(sNum);
+      cards += `
+        <button class="stage-btn ${isDone ? "done" : ""}" onclick="startStage(${sNum})">
+          <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:900;color:var(--wood-dark);margin-bottom:4px;">
+            <span>Ải #${sNum}</span>
+            <span>${isDone ? "✅ Đã phá ải" : "📜 4 thẻ từ"}</span>
+          </div>
+          <div style="font-size:14px;font-weight:800;color:var(--ink-main);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+            ${escapeHtml(firstWord.vi)}...
+          </div>
+        </button>
+      `;
+    }
+
+    return `
+      <div class="wood-frame hero-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <span class="seal-badge">${meta.tag}</span>
+          <button class="btn-wood" onclick="goHome()">← Quay Lại</button>
+        </div>
+        <div class="hero-title">${meta.name}</div>
+        <div class="hero-sub">${meta.desc}</div>
+        <div class="stage-grid">${cards}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;">
+          <button class="btn-wood" ${page <= 1 ? "disabled style='opacity:0.45'" : `onclick="setLevelPage(${page - 1})"`}>◀ Trang trước</button>
+          <span style="font-size:13px;font-weight:800;">Trang ${page} / ${totalPages}</span>
+          <button class="btn-wood" ${page >= totalPages ? "disabled style='opacity:0.45'" : `onclick="setLevelPage(${page + 1})"`}>Trang sau ▶</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderWordCard(w, stepLabel, actionHtml) {
+    return `
+      <div class="wood-frame flashcard">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+          <span class="seal-badge">Thẻ #${w.id} • HSK ${w.lv} • ${escapeHtml(w.topic)}</span>
+          <span style="font-size:12px;font-weight:900;color:var(--wood-dark);">${stepLabel}</span>
+        </div>
+
+        <div class="meaning-banner">
+          <div style="font-size:11px;font-weight:800;color:var(--ink-sub);text-transform:uppercase;">Nghĩa Tiếng Việt</div>
+          <div class="meaning-vi">${escapeHtml(w.vi)}</div>
+        </div>
+
+        <div class="lang-box en">
+          <div class="lang-head">
+            <span class="lang-label">🇬🇧 Tiếng Anh</span>
+            <div>
+              <button class="btn-wood" style="padding:4px 8px;font-size:12px;" onclick="speakText('${escapeHtml(w.en).replace(/'/g, "\\'")}', 'en-US', 0.95)">🔊 Chuẩn</button>
+              <button class="btn-wood" style="padding:4px 8px;font-size:12px;" onclick="speakText('${escapeHtml(w.en).replace(/'/g, "\\'")}', 'en-US', 0.65)">🐢 0.7x</button>
+            </div>
+          </div>
+          <div class="word-main">${escapeHtml(w.en)}</div>
+          <div class="word-sub">${escapeHtml(w.ipa)}</div>
+          <div class="phonetic-vi">🗣️ Âm bồi: ${escapeHtml(w.enBo)}</div>
+        </div>
+
+        <div class="lang-box zh">
+          <div class="lang-head">
+            <span class="lang-label">🇨🇳 Tiếng Trung</span>
+            <div>
+              <button class="btn-wood" style="padding:4px 8px;font-size:12px;" onclick="speakText('${escapeHtml(w.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.95)">🔊 Chuẩn</button>
+              <button class="btn-wood" style="padding:4px 8px;font-size:12px;" onclick="speakText('${escapeHtml(w.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.65)">🐢 0.7x</button>
+            </div>
+          </div>
+          <div class="word-main">${escapeHtml(w.zh)}</div>
+          <div class="word-sub">${escapeHtml(w.py)}</div>
+          <div class="phonetic-vi">🗣️ Âm bồi: ${escapeHtml(w.zhBo)}</div>
+        </div>
+
+        <div class="mnemonic-box">
+          <strong>🧠 Mẹo Nhớ Nhanh • Não Cá Vàng:</strong> ${escapeHtml(w.tip)}
+        </div>
+
+        <div style="margin-top:14px;">${actionHtml}</div>
+      </div>
+    `;
+  }
+
+  function renderStage() {
+    const startId = (state.stageNum - 1) * 4 + 1;
+    if (state.cardIdx < 4) {
+      const w = getWord(startId + state.cardIdx);
+      const navHtml = `
+        <div style="display:flex;gap:8px;">
+          ${state.cardIdx > 0 ? `<button class="btn-wood" onclick="prevCard()">← Thẻ trước</button>` : `<button class="btn-wood" onclick="openLevel(${w.lv})">← DS Ải</button>`}
+          <button class="btn-wood btn-cinnabar" style="flex:1;justify-content:center;padding:11px;" onclick="nextCard()">
+            ${state.cardIdx < 3 ? "Đã Nhớ • Thẻ Tiếp Theo ➔" : "Vào Thử Thách Hỏi Ngu 🎯"}
+          </button>
+        </div>
+      `;
+      return renderWordCard(w, `Ải #${state.stageNum} • Thẻ ${state.cardIdx + 1}/4`, navHtml);
+    }
+
+    // Câu Hỏi Ngu cuối ải
+    const t = state.quizTarget;
+    const answered = state.quizAnswered !== null;
+    const isCorrect = state.quizAnswered === t.id;
+    const optsHtml = state.quizOptions.map(opt => {
+      let cls = "quiz-option";
+      if (answered) {
+        if (opt.id === t.id) cls += " correct";
+        else if (opt.id === state.quizAnswered) cls += " wrong";
+      }
+      return `<button class="${cls}" onclick="answerStageQuiz(${opt.id})">${escapeHtml(opt.vi)}</button>`;
+    }).join("");
+
+    return `
+      <div class="wood-frame flashcard">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="seal-badge">Thử Thách Hỏi Ngu • Ải #${state.stageNum}</span>
+          <button class="btn-wood" onclick="prevCard()">← Xem lại thẻ</button>
+        </div>
+
+        <div class="meaning-banner">
+          <div style="font-size:13px;font-weight:800;color:var(--ink-sub);margin-bottom:6px;">
+            Nghe âm bồi này đoán xem là câu gì nhé:
+          </div>
+          <div style="font-size:20px;font-weight:900;color:var(--ink-main);">
+            🇬🇧 "${escapeHtml(t.enBo)}" &nbsp;|&nbsp; 🇨🇳 "${escapeHtml(t.zhBo)}"
+          </div>
+          <div style="margin-top:8px;">
+            <button class="btn-wood" style="padding:4px 9px;font-size:12px;" onclick="speakText('${escapeHtml(t.en).replace(/'/g, "\\'")}', 'en-US', 0.9)">🔊 Anh</button>
+            <button class="btn-wood" style="padding:4px 9px;font-size:12px;" onclick="speakText('${escapeHtml(t.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.9)">🔊 Trung</button>
+          </div>
+        </div>
+
+        <div>${optsHtml}</div>
+
+        ${answered ? `
+          <div class="mnemonic-box" style="margin-top:10px;">
+            <strong>${isCorrect ? "🎉 Chuẩn Không Cần Chỉnh! (+30 Xu)" : "🤣 Bị Troll Rồi Cá Vàng Ơi!"}</strong><br>
+            Đáp án: <strong>${escapeHtml(t.vi)}</strong> (${escapeHtml(t.en)} / ${escapeHtml(t.zh)})<br>
+            <em>Mẹo: ${escapeHtml(t.tip)}</em>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:12px;">
+            <button class="btn-wood" onclick="startStage(${state.stageNum})">🔄 Chơi lại ải</button>
+            ${state.stageNum < 1250 ? `<button class="btn-wood btn-jade" style="flex:1;justify-content:center;padding:11px;" onclick="startStage(${state.stageNum + 1})">Tiến Tới Ải #${state.stageNum + 1} ➔</button>` : ""}
+          </div>
+        ` : ""}
+      </div>
+    `;
+  }
+
+  function renderFilterPills(fnName) {
+    let html = `<div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;">`;
+    html += `<button class="btn-wood ${state.filterLv === 0 ? "btn-cinnabar" : ""}" style="padding:4px 8px;font-size:11px;" onclick="${fnName}(0)">Tất cả 5.000</button>`;
+    for (let i = 1; i <= 6; i++) {
+      html += `<button class="btn-wood ${state.filterLv === i ? "btn-cinnabar" : ""}" style="padding:4px 8px;font-size:11px;" onclick="${fnName}(${i})">HSK ${i}</button>`;
+    }
+    html += `</div>`;
+    return html;
+  }
+
+  function renderMiniQuiz(isListen) {
+    const t = state.quizTarget;
+    const answered = state.quizAnswered !== null;
+    const isCorrect = state.quizAnswered === t.id;
+    const fn = isListen ? "startListen" : "startEndless";
+
+    const optsHtml = state.quizOptions.map(opt => {
+      let cls = "quiz-option";
+      if (answered) {
+        if (opt.id === t.id) cls += " correct";
+        else if (opt.id === state.quizAnswered) cls += " wrong";
+      }
+      return `<button class="${cls}" onclick="answerMiniQuiz(${opt.id}, '${isListen ? "listen" : "endless"}')">${escapeHtml(opt.vi)}</button>`;
+    }).join("");
+
+    return `
+      <div class="wood-frame flashcard">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <span class="seal-badge">${isListen ? "🎧 Luyện Tai Nghe Phản Xạ" : "🎲 Hỏi Ngu Vô Tận"}</span>
+          <span style="font-size:12px;font-weight:800;">Thẻ #${t.id} (HSK ${t.lv})</span>
+        </div>
+
+        ${renderFilterPills(fn)}
+
+        <div class="meaning-banner">
+          ${isListen ? `
+            <div style="font-size:14px;font-weight:800;color:var(--ink-sub);margin-bottom:8px;">Bấm loa nghe phát âm và chọn nghĩa đúng:</div>
+            <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+              <button class="btn-wood btn-jade" onclick="speakText('${escapeHtml(t.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.95)">🔊 Nghe Tiếng Trung</button>
+              <button class="btn-wood" onclick="speakText('${escapeHtml(t.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.65)">🐢 Trung 0.7x</button>
+              <button class="btn-wood btn-brass" onclick="speakText('${escapeHtml(t.en).replace(/'/g, "\\'")}', 'en-US', 0.95)">🔊 Nghe Tiếng Anh</button>
+            </div>
+          ` : `
+            <div style="font-size:13px;font-weight:800;color:var(--ink-sub);margin-bottom:4px;">Câu này dịch sang tiếng Việt là gì?</div>
+            <div style="font-size:21px;font-weight:900;color:var(--ink-main);">${escapeHtml(t.en)} / ${escapeHtml(t.zh)}</div>
+            <div style="font-size:14px;font-weight:800;color:var(--cinnabar-dark);margin-top:4px;">
+              🗣️ ${escapeHtml(t.enBo)} • ${escapeHtml(t.zhBo)}
+            </div>
+          `}
+        </div>
+
+        <div>${optsHtml}</div>
+
+        ${answered ? `
+          <div class="mnemonic-box">
+            <strong>${isCorrect ? "🎉 Quá Đỉnh! (+20 Xu)" : "🤣 Sai Rồi Thư Sinh Ơi!"}</strong><br>
+            <strong>${escapeHtml(t.vi)}</strong>: ${escapeHtml(t.en)} (${escapeHtml(t.enBo)}) — ${escapeHtml(t.zh)} (${escapeHtml(t.zhBo)})<br>
+            <em>Mẹo: ${escapeHtml(t.tip)}</em>
+          </div>
+          <button class="btn-wood btn-cinnabar" style="width:100%;justify-content:center;padding:12px;margin-top:10px;" onclick="${fn}()">
+            Câu Tiếp Theo ➔
+          </button>
+        ` : ""}
+      </div>
+    `;
+  }
+
+  function renderMatch() {
+    if (state.matchTime <= 0) {
+      return `
+        <div class="wood-frame flashcard" style="text-align:center;">
+          <span class="seal-badge">Hết Giờ Thử Thách!</span>
+          <div class="hero-title" style="margin-top:10px;">Bạn Đã Vượt Qua ${state.matchRound - 1} Vòng Ghép Thẻ!</div>
+          <div class="hero-sub" style="margin-bottom:14px;">Tổng điểm hiện tại: <strong>${state.score} Xu</strong></div>
+          <button class="btn-wood btn-cinnabar" style="padding:12px 20px;" onclick="startMatch()">⚡ Chơi Lại Ván Mới 45s</button>
+        </div>
+      `;
+    }
+
+    const cardsHtml = state.matchItems.map((it, idx) => {
+      const isSel = state.matchSelected === idx;
+      const isDone = state.matchCleared.includes(it.pair);
+      return `
+        <div class="match-card ${isSel ? "selected" : ""} ${isDone ? "matched" : ""}" onclick="pickMatchCard(${idx})">
+          <div>${escapeHtml(it.text)}</div>
+          ${it.sub ? `<div style="font-size:11px;color:var(--cinnabar-dark);margin-top:3px;">${escapeHtml(it.sub)}</div>` : ""}
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="wood-frame flashcard">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="seal-badge">⚡ Ghép Thẻ Siêu Tốc • Vòng ${state.matchRound}</span>
+          <span class="stat-pill" id="match-timer">⏳ ${state.matchTime}s</span>
+        </div>
+        <div style="font-size:12px;color:var(--ink-sub);margin-top:6px;">
+          Chạm 1 thẻ Nghĩa Việt và 1 thẻ Song Ngữ tương ứng (Xong vòng cộng thêm <strong>+8 giây</strong>):
+        </div>
+        <div class="match-grid">${cardsHtml}</div>
+      </div>
+    `;
+  }
+
+  function renderNotebook() {
+    const q = state.nbQuery.trim().toLowerCase();
+    const matched = [];
+    for (let id = 1; id <= 5000; id++) {
+      const w = getWord(id);
+      if (state.nbLv !== 0 && w.lv !== state.nbLv) continue;
+      const isLearned = state.learnedIds.includes(id);
+      if (state.nbFilter === "learned" && !isLearned) continue;
+      if (state.nbFilter === "unlearned" && isLearned) continue;
+      if (q) {
+        const hay = `#${id} ${w.vi} ${w.en} ${w.enBo} ${w.zh} ${w.py} ${w.zhBo}`.toLowerCase();
+        if (!hay.includes(q)) continue;
+      }
+      matched.push(w);
+    }
+
+    const perPage = 25;
+    const totalPages = Math.max(1, Math.ceil(matched.length / perPage));
+    const page = Math.max(1, Math.min(totalPages, state.nbPage));
+    const slice = matched.slice((page - 1) * perPage, page * perPage);
+
+    const rowsHtml = slice.map(w => {
+      const done = state.learnedIds.includes(w.id);
+      return `
+        <div style="background:var(--paper-card);border:1.5px solid var(--wood-light);border-radius:10px;padding:10px;margin-bottom:8px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;margin-bottom:4px;">
+            <span style="color:var(--cinnabar-dark);">#${w.id} • HSK ${w.lv} • ${escapeHtml(w.topic)}</span>
+            <span>${done ? "✅ Đã thuộc" : "📜 Chưa học"}</span>
+          </div>
+          <div style="font-size:16px;font-weight:900;color:var(--ink-main);margin-bottom:4px;">${escapeHtml(w.vi)}</div>
+          <div style="font-size:13px;margin-bottom:3px;">
+            🇬🇧 <strong>${escapeHtml(w.en)}</strong> — <span style="color:var(--cinnabar-dark);font-weight:800;">${escapeHtml(w.enBo)}</span>
+            <button class="btn-wood" style="padding:2px 6px;font-size:11px;margin-left:4px;" onclick="speakText('${escapeHtml(w.en).replace(/'/g, "\\'")}', 'en-US', 0.95)">🔊</button>
+          </div>
+          <div style="font-size:13px;margin-bottom:4px;">
+            🇨🇳 <strong>${escapeHtml(w.zh)}</strong> (${escapeHtml(w.py)}) — <span style="color:var(--cinnabar-dark);font-weight:800;">${escapeHtml(w.zhBo)}</span>
+            <button class="btn-wood" style="padding:2px 6px;font-size:11px;margin-left:4px;" onclick="speakText('${escapeHtml(w.zh).replace(/'/g, "\\'")}', 'zh-CN', 0.95)">🔊</button>
+          </div>
+          <div style="font-size:12px;color:var(--ink-sub);">💡 ${escapeHtml(w.tip)}</div>
+        </div>
+      `;
+    }).join("");
+
+    let lvTabs = `<div style="display:flex;flex-wrap:wrap;gap:5px;margin:8px 0;">`;
+    lvTabs += `<button class="btn-wood ${state.nbLv === 0 ? "btn-cinnabar" : ""}" style="padding:4px 8px;font-size:11px;" onclick="setNbLv(0)">Tất cả</button>`;
+    for (let i = 1; i <= 6; i++) {
+      lvTabs += `<button class="btn-wood ${state.nbLv === i ? "btn-cinnabar" : ""}" style="padding:4px 8px;font-size:11px;" onclick="setNbLv(${i})">HSK ${i}</button>`;
+    }
+    lvTabs += `</div>`;
+
+    return `
+      <div class="wood-frame flashcard">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <span class="seal-badge">📚 Tàng Kinh Các Chống Lú (${matched.length} thẻ)</span>
+          <button class="btn-wood" onclick="goHome()">← Trang Chủ</button>
+        </div>
+
+        <input type="text" class="input-wood" style="width:100%;" value="${escapeHtml(state.nbQuery)}" oninput="updateNbSearch(this.value)" placeholder="Tìm theo #ID, tiếng Việt, Anh, Hán, Pinyin hoặc âm bồi...">
+
+        ${lvTabs}
+
+        <div style="display:flex;gap:6px;margin-bottom:10px;">
+          <button class="btn-wood ${state.nbFilter === "all" ? "btn-jade" : ""}" style="padding:4px 8px;font-size:11px;" onclick="setNbFilter('all')">Tất cả</button>
+          <button class="btn-wood ${state.nbFilter === "learned" ? "btn-jade" : ""}" style="padding:4px 8px;font-size:11px;" onclick="setNbFilter('learned')">Đã thuộc (${state.learnedIds.length})</button>
+          <button class="btn-wood ${state.nbFilter === "unlearned" ? "btn-jade" : ""}" style="padding:4px 8px;font-size:11px;" onclick="setNbFilter('unlearned')">Chưa học</button>
+        </div>
+
+        <div>${rowsHtml || "<p style='text-align:center;padding:20px;'>Không tìm thấy thẻ từ phù hợp.</p>"}</div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;">
+          <button class="btn-wood" ${page <= 1 ? "disabled style='opacity:0.45'" : `onclick="setNbPage(${page - 1})"`}>◀ Trước</button>
+          <span style="font-size:12px;font-weight:800;">Trang ${page} / ${totalPages}</span>
+          <button class="btn-wood" ${page >= totalPages ? "disabled style='opacity:0.45'" : `onclick="setNbPage(${page + 1})"`}>Sau ▶</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function render() {
+    const app = document.getElementById("app");
+    if (!app) return;
+    try {
+      let bodyHtml = "";
+      if (state.view === "home") bodyHtml = renderHome();
+      else if (state.view === "level") bodyHtml = renderLevel();
+      else if (state.view === "stage") bodyHtml = renderStage();
+      else if (state.view === "endless") bodyHtml = renderMiniQuiz(false);
+      else if (state.view === "listen") bodyHtml = renderMiniQuiz(true);
+      else if (state.view === "match") bodyHtml = renderMatch();
+      else if (state.view === "notebook") bodyHtml = renderNotebook();
+
+      app.innerHTML = renderTopBar() + bodyHtml + `
+        <div class="footer-tip">
+          💡 Bí quyết não cá vàng: Bấm loa nghe chuẩn ➔ Đọc to âm bồi tiếng Việt ➔ Tưởng tượng hình ảnh hài hước trong 3 giây!
+        </div>
+      `;
+    } catch (err) {
+      app.innerHTML = `<div class="wood-frame flashcard"><p>Đang khôi phục giao diện... <button class="btn-wood" onclick="goHome()">Về Trang Chủ</button></p></div>`;
+    }
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
