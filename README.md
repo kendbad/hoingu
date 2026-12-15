@@ -1,6 +1,6 @@
 # Hỏi Ngu Song Ngữ: Anh – Trung 5.000 Từ
 
-Ứng dụng web học song ngữ **Tiếng Anh & Tiếng Trung** cùng lúc qua **âm bồi tiếng Việt trực quan**, **mẹo nhớ nhanh não cá vàng** và **3 chế độ mini-game phản xạ** — thiết kế tối giản theo phong cách **Tối Giản Thư Các** (giấy xuyến ấm, dấu ấn chu sa, không phụ thuộc framework runtime).
+Ứng dụng web học song ngữ **Tiếng Anh & Tiếng Trung** cùng lúc qua **âm bồi tiếng Việt trực quan**, **mẹo nhớ nhanh não cá vàng** và **3 chế độ mini-game phản xạ** — thiết kế theo phong cách **Cổ Trang Đan Mây & Gỗ Trắc** (nền đan mây màu be, khung gỗ trắc chốt đồng 3D, thẻ giấy dó kem ngà, dấu ấn chu sa & ngọc bích, không phụ thuộc framework runtime).
 
 - **Live Demo:** https://hoingu.pages.dev
 - **Repository:** https://github.com/kendbad/hoingu

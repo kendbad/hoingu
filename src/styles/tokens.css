@@ -1,44 +1,99 @@
 :root {
-  --bg-paper: #F7F4EE;
-  --bg-surface: #FFFDF9;
-  --bg-inset: #F1ECE3;
-  --bg-glass: rgba(247, 244, 238, 0.88);
+  /* Warm Beige Rattan Canvas */
+  --bg-rattan-base: #d4bc94;
+  --bg-rattan-light: #e5d1ae;
+  --bg-rattan-deep: #b89a6e;
 
-  --bg-en: #F4F6F9;
-  --border-en: rgba(38, 61, 89, 0.12);
-  --ink-en: #2B4562;
+  /* Giấy Dó Kem Ngà */
+  --bg-paper: #f8f2e6;
+  --bg-surface: #f8f2e6;
+  --bg-surface-alt: #efe4d0;
+  --bg-inset: #efe4d0;
+  --bg-inset-deep: #e6d7be;
+  --bg-glass: rgba(72, 43, 21, 0.94);
 
-  --bg-zh: #FBF4EF;
-  --border-zh: rgba(165, 62, 42, 0.14);
-  --ink-zh: #8F3323;
+  /* Gỗ Trắc Chạm Khắc 3D */
+  --wood-darkest: #2f1b0e;
+  --wood-dark: #4a2e1b;
+  --wood-mid: #6b4423;
+  --wood-light: #8c5a32;
 
-  --ink-primary: #1F1A17;
-  --ink-secondary: #62574E;
-  --ink-muted: #8A7F75;
+  /* Chốt Đồng Cổ */
+  --brass: #b88c2c;
+  --brass-bright: #d9b452;
+  --brass-dark: #7a5914;
+  --brass-soft: #f5ebd2;
+  --brass-border: rgba(184, 140, 44, 0.48);
 
-  --border-subtle: rgba(44, 34, 24, 0.09);
-  --border-strong: rgba(44, 34, 24, 0.18);
+  /* Cặp Ngôn Ngữ EN / ZH hài hòa trên giấy dó */
+  --bg-en: #eef1ea;
+  --border-en: rgba(46, 74, 86, 0.24);
+  --ink-en: #284654;
 
-  --accent-vermilion: #C0392B;
-  --accent-vermilion-hover: #A52E22;
-  --accent-vermilion-soft: #FDF1EF;
-  --accent-vermilion-border: rgba(192, 57, 43, 0.24);
+  --bg-zh: #f6e9dc;
+  --border-zh: rgba(154, 56, 38, 0.25);
+  --ink-zh: #8c2e1e;
 
-  --accent-sage: #2D6A4F;
-  --accent-sage-soft: #EEF6F1;
-  --accent-sage-border: rgba(45, 106, 79, 0.26);
+  /* Mực Tàu Nâu Đen — êm mắt, tương phản cao */
+  --ink-primary: #2a1c11;
+  --ink-secondary: #5c4632;
+  --ink-muted: #7a6148;
 
-  --accent-ochre: #9A6B1D;
-  --accent-ochre-soft: #FBF5E8;
-  --accent-ochre-border: rgba(173, 122, 37, 0.24);
+  --border-subtle: rgba(74, 46, 27, 0.18);
+  --border-strong: rgba(74, 46, 27, 0.36);
 
-  --shadow-card: 0 1px 2px rgba(31, 26, 23, 0.04), 0 10px 26px rgba(31, 26, 23, 0.035);
-  --shadow-hover: 0 4px 12px rgba(31, 26, 23, 0.07), 0 14px 30px rgba(31, 26, 23, 0.05);
-  --shadow-float: 0 10px 30px rgba(31, 26, 23, 0.12);
+  /* Đỏ Chu Sa Ấn Triện */
+  --accent-vermilion: #b83b2b;
+  --accent-vermilion-hover: #962b1d;
+  --accent-vermilion-deep: #5c170f;
+  --accent-vermilion-soft: #f9e6e1;
+  --accent-vermilion-border: rgba(184, 59, 43, 0.36);
+
+  /* Xanh Ngọc Bích Trầm */
+  --accent-sage: #2e6041;
+  --accent-sage-hover: #214931;
+  --accent-sage-deep: #153120;
+  --accent-sage-soft: #e2eee4;
+  --accent-sage-border: rgba(46, 96, 65, 0.36);
+
+  /* Hoàng Thổ / Vàng Đồng (Mẹo nhớ) */
+  --accent-ochre: #8c5e14;
+  --accent-ochre-soft: #f4e8cd;
+  --accent-ochre-border: rgba(184, 140, 44, 0.52);
+
+  /* 3D Carved Rosewood Elevation Shadows */
+  --shadow-wood-frame:
+    inset 0 0 0 1.5px rgba(201, 159, 64, 0.62),
+    inset 0 1px 0 rgba(255, 250, 238, 0.9),
+    inset 0 3px 8px rgba(74, 46, 27, 0.08),
+    0 0 0 1.5px var(--wood-darkest),
+    0 3px 0 1px var(--wood-darkest),
+    0 10px 24px rgba(42, 26, 14, 0.24);
+
+  --shadow-wood-card:
+    inset 0 0 0 1px rgba(201, 159, 64, 0.52),
+    inset 0 1px 0 rgba(255, 250, 238, 0.85),
+    0 0 0 1px var(--wood-darkest),
+    0 3px 0 0.5px var(--wood-darkest),
+    0 6px 14px rgba(42, 26, 14, 0.2);
+
+  --shadow-wood-card-hover:
+    inset 0 0 0 1px rgba(217, 180, 82, 0.72),
+    inset 0 1px 0 rgba(255, 252, 242, 0.92),
+    0 0 0 1px var(--wood-darkest),
+    0 5px 0 0.5px var(--wood-darkest),
+    0 12px 22px rgba(42, 26, 14, 0.26);
+
+  --shadow-btn-wood:
+    inset 0 1px 0 rgba(255, 253, 245, 0.85),
+    0 3px 0 var(--wood-dark),
+    0 4px 8px rgba(42, 26, 14, 0.16);
+
+  --shadow-float: 0 12px 28px rgba(42, 26, 14, 0.34);
 
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 16px;
+  --radius-lg: 15px;
   --radius-pill: 999px;
 
   --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

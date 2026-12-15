@@ -4,8 +4,8 @@
   "description": "Học song ngữ Tiếng Anh & Tiếng Trung qua âm bồi tiếng Việt, mẹo nhớ nhanh và 3 chế độ mini-game phản xạ.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F7F4EE",
-  "theme_color": "#F7F4EE",
+  "background_color": "#D4BC94",
+  "theme_color": "#482B15",
   "lang": "vi",
   "icons": [
     {
